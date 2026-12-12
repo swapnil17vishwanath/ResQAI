@@ -1,0 +1,55 @@
+name: Deploy ResQAI
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v6
+      - name: Publish images
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          repo="ghcr.io/${GITHUB_REPOSITORY,,}"
+          for service in backend frontend; do
+            docker build -t "$repo-$service:$GITHUB_SHA" "$service"
+            docker push "$repo-$service:$GITHUB_SHA"
+          done
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Migrate and update Container Apps
+        env:
+          RG: ${{ vars.AZURE_RESOURCE_GROUP }}
+          MIGRATE: ${{ vars.AZURE_MIGRATION_JOB }}
+          API: ${{ vars.AZURE_API_APP }}
+          WEB: ${{ vars.AZURE_WEB_APP }}
+        run: |
+          set -euo pipefail
+          repo="ghcr.io/${GITHUB_REPOSITORY,,}"
+          az containerapp job update -g "$RG" -n "$MIGRATE" --image "$repo-backend:$GITHUB_SHA"
+          job_id=$(az containerapp job start -g "$RG" -n "$MIGRATE" --query name -o tsv)
+          for attempt in {1..60}; do
+            status=$(az containerapp job execution show -g "$RG" -n "$MIGRATE" --job-execution-name "$job_id" --query properties.status -o tsv)
+            if [ "$status" = Succeeded ]; then
+              az containerapp update -g "$RG" -n "$API" --image "$repo-backend:$GITHUB_SHA"
+              az containerapp update -g "$RG" -n "$WEB" --image "$repo-frontend:$GITHUB_SHA"
+              exit 0
+            fi
+            if [ "$status" = Failed ] || [ "$status" = Stopped ]; then exit 1; fi
+            sleep 10
+          done
+          echo "Migration timed out" >&2
+          exit 1

@@ -1,0 +1,973 @@
+{
+  "info": {
+    "name": "ResQAI QA API lifecycle",
+    "description": "Run in order with cookie persistence against an isolated ResQAI demo stack. This collection creates synthetic reports and modifies demo team state.",
+    "schema": "https://schema.postman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8012/api"
+    },
+    {
+      "key": "admin_email",
+      "value": "operator@resqai.local"
+    },
+    {
+      "key": "admin_password",
+      "value": ""
+    },
+    {
+      "key": "citizen_email",
+      "value": ""
+    },
+    {
+      "key": "citizen_password",
+      "value": "QA-fixture-only-9144"
+    },
+    {
+      "key": "incident_id",
+      "value": ""
+    },
+    {
+      "key": "team_id",
+      "value": ""
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const url=pm.variables.replaceIn('{{base_url}}');",
+          "if (!/^http:\\/\\/(127\\.0\\.0\\.1|localhost)(:\\d+)?\\/api\\/?$/.test(url)) throw new Error('Use a loopback QA instance');"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication and role boundaries",
+      "item": [
+        {
+          "name": "Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/health"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json()).to.deep.equal({status:'ok'}); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Clear existing cookie",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/auth/logout"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 204', () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Guest cannot read incidents",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/incident"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Invalid email is rejected",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": \"invalid\", \"password\": \"{{citizen_password}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 422', () => pm.response.to.have.status(422));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen registration",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": \"{{citizen_email}}\", \"password\": \"{{citizen_password}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('citizen_email','postman-'+Date.now()+'@example.org');"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body).to.include.keys('id','email','role'); pm.expect(body).not.to.have.property('password_hash'); });",
+                  "pm.test('Contract 2', () => { const cookie=pm.response.headers.get('Set-Cookie'); pm.expect(cookie).to.include('HttpOnly'); pm.expect(cookie.toLowerCase()).to.include('samesite=strict'); });",
+                  "pm.test('Contract 3', () => { pm.expect(pm.response.json().role).to.equal('citizen'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Current user is a citizen",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/auth/me"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body).to.include.keys('id','email','role'); pm.expect(body).not.to.have.property('password_hash'); });",
+                  "pm.test('Contract 2', () => { pm.expect(pm.response.json().role).to.equal('citizen'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Duplicate registration",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": \"{{citizen_email}}\", \"password\": \"{{citizen_password}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 409', () => pm.response.to.have.status(409));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen cannot list accounts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/users"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 403', () => pm.response.to.have.status(403));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen cannot view audit log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/audit"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 403', () => pm.response.to.have.status(403));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "New citizen has an empty feed",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/incident"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json()).to.deep.equal([]); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen logout",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/auth/logout"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 204', () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Incorrect password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": \"{{citizen_email}}\", \"password\": \"wrong-fixture-9144\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen can sign in again",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": \"{{citizen_email}}\", \"password\": \"{{citizen_password}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body).to.include.keys('id','email','role'); pm.expect(body).not.to.have.property('password_hash'); });",
+                  "pm.test('Contract 2', () => { const cookie=pm.response.headers.get('Set-Cookie'); pm.expect(cookie).to.include('HttpOnly'); pm.expect(cookie.toLowerCase()).to.include('samesite=strict'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen submit invalid location",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/incident",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"title\": \"Postman QA fire report\", \"description\": \"Exercise report: fire inside an unoccupied hall.\", \"location\": \"QA training sector\", \"latitude\": 91, \"longitude\": 73.856, \"people\": 100, \"injuries\": 20, \"location_risk\": 5, \"weather\": 5, \"damage\": 5}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 422', () => pm.response.to.have.status(422));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen creates incident",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/incident",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"title\": \"Postman QA fire report\", \"description\": \"Exercise report: fire inside an unoccupied hall.\", \"location\": \"QA training sector\", \"latitude\": 18.52, \"longitude\": 73.856, \"people\": 100, \"injuries\": 20, \"location_risk\": 5, \"weather\": 5, \"damage\": 5}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body.status).to.equal('Reported'); pm.collectionVariables.set('incident_id',body.id); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen reads owned incident",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/incident/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body.images).to.deep.equal([]); pm.expect(body.severity).to.equal('Pending'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen cannot initiate analysis",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/analyze/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 403', () => pm.response.to.have.status(403));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Citizen cannot delete incident",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base_url}}/incident/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 403', () => pm.response.to.have.status(403));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Close citizen session",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/auth/logout"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 204', () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Operator workflow and dashboard data",
+      "item": [
+        {
+          "name": "Administrator sign-in",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": \"{{admin_email}}\", \"password\": \"{{admin_password}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body).to.include.keys('id','email','role'); pm.expect(body).not.to.have.property('password_hash'); });",
+                  "pm.test('Contract 2', () => { const cookie=pm.response.headers.get('Set-Cookie'); pm.expect(cookie).to.include('HttpOnly'); pm.expect(cookie.toLowerCase()).to.include('samesite=strict'); });",
+                  "pm.test('Contract 3', () => { pm.expect(pm.response.json().role).to.equal('admin'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "App configuration",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/config"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json().demo).to.equal(true); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Reject cross-origin mutation",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "http://unrelated.example"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/incident",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"title\": \"Postman QA fire report\", \"description\": \"Exercise report: fire inside an unoccupied hall.\", \"location\": \"QA training sector\", \"latitude\": 18.52, \"longitude\": 73.856, \"people\": 100, \"injuries\": 20, \"location_risk\": 5, \"weather\": 5, \"damage\": 5}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 403', () => pm.response.to.have.status(403));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dashboard incident feed",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/incident"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json().some(item=>item.id===Number(pm.collectionVariables.get('incident_id')))).to.equal(true); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Reject invalid incident transition",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/incident/{{incident_id}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"status\": \"Finished\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 422', () => pm.response.to.have.status(422));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Report requires analysis",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/generate-report/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 409', () => pm.response.to.have.status(409));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Analyze and estimate severity",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/analyze/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const r=pm.response.json(); pm.expect(r).to.include({category:'Fire',severity:'Critical',score:100}); pm.expect(r.plan).to.have.length(4); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Stored executive report",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/generate-report/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json().resources).to.include('Fire Truck'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Select available team",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/resources"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const t=pm.response.json().find(team=>team.status==='Available' && team.kind==='Fire Truck'); pm.expect(t).to.exist; pm.collectionVariables.set('team_id',t.id); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Validate assignment request",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/allocate/{{incident_id}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"team_id\": \"invalid\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 422', () => pm.response.to.have.status(422));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Approve resource allocation",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/allocate/{{incident_id}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"team_id\": \"{{team_id}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json().released_at).to.equal(null); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Repeated claim conflicts",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/allocate/{{incident_id}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"team_id\": \"{{team_id}}\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 409', () => pm.response.to.have.status(409));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Resolve incident",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/incident/{{incident_id}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"status\": \"Resolved\"}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json().status).to.equal('Resolved'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Verify release",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/incident/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { const body=pm.response.json(); pm.expect(body.agents).to.have.length(5); pm.expect(body.assignments[0].released).to.equal(true); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Verify audit record",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/audit"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Contract 1', () => { pm.expect(pm.response.json().some(a=>a.incident_id===Number(pm.collectionVariables.get('incident_id')) && a.action==='incident.status:Resolved')).to.equal(true); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Remove only the generated incident",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base_url}}/incident/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 204', () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Deleted incident returns 404",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/incident/{{incident_id}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+                  "pm.test('JSON response', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "pm.test('Error body has detail', () => {pm.expect(pm.response.json()).to.have.property('detail');});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base_url}}/auth/logout"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 204', () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

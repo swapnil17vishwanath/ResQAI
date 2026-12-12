@@ -1,0 +1,5186 @@
+[
+  {
+    "id": "ALLOC-0001",
+    "incident_ref": "INC-0001",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0002",
+    "incident_ref": "INC-0002",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0003",
+    "incident_ref": "INC-0003",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0004",
+    "incident_ref": "INC-0004",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0005",
+    "incident_ref": "INC-0005",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0006",
+    "incident_ref": "INC-0006",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0007",
+    "incident_ref": "INC-0007",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0008",
+    "incident_ref": "INC-0008",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0009",
+    "incident_ref": "INC-0009",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0010",
+    "incident_ref": "INC-0010",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0011",
+    "incident_ref": "INC-0011",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0012",
+    "incident_ref": "INC-0012",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0013",
+    "incident_ref": "INC-0013",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0014",
+    "incident_ref": "INC-0014",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0015",
+    "incident_ref": "INC-0015",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0016",
+    "incident_ref": "INC-0016",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0017",
+    "incident_ref": "INC-0017",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0018",
+    "incident_ref": "INC-0018",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0019",
+    "incident_ref": "INC-0019",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0020",
+    "incident_ref": "INC-0020",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0021",
+    "incident_ref": "INC-0021",
+    "category": "Earthquake",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0022",
+    "incident_ref": "INC-0022",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0023",
+    "incident_ref": "INC-0023",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0024",
+    "incident_ref": "INC-0024",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0025",
+    "incident_ref": "INC-0025",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0026",
+    "incident_ref": "INC-0026",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0027",
+    "incident_ref": "INC-0027",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0028",
+    "incident_ref": "INC-0028",
+    "category": "Earthquake",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0029",
+    "incident_ref": "INC-0029",
+    "category": "Earthquake",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0030",
+    "incident_ref": "INC-0030",
+    "category": "Earthquake",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0031",
+    "incident_ref": "INC-0031",
+    "category": "Medical Emergency",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0032",
+    "incident_ref": "INC-0032",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0033",
+    "incident_ref": "INC-0033",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0034",
+    "incident_ref": "INC-0034",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0035",
+    "incident_ref": "INC-0035",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0036",
+    "incident_ref": "INC-0036",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0037",
+    "incident_ref": "INC-0037",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0038",
+    "incident_ref": "INC-0038",
+    "category": "Medical Emergency",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0039",
+    "incident_ref": "INC-0039",
+    "category": "Medical Emergency",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0040",
+    "incident_ref": "INC-0040",
+    "category": "Medical Emergency",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0041",
+    "incident_ref": "INC-0041",
+    "category": "Accident",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0042",
+    "incident_ref": "INC-0042",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0043",
+    "incident_ref": "INC-0043",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0044",
+    "incident_ref": "INC-0044",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0045",
+    "incident_ref": "INC-0045",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0046",
+    "incident_ref": "INC-0046",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0047",
+    "incident_ref": "INC-0047",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0048",
+    "incident_ref": "INC-0048",
+    "category": "Accident",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0049",
+    "incident_ref": "INC-0049",
+    "category": "Accident",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0050",
+    "incident_ref": "INC-0050",
+    "category": "Accident",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0051",
+    "incident_ref": "INC-0051",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0052",
+    "incident_ref": "INC-0052",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0053",
+    "incident_ref": "INC-0053",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0054",
+    "incident_ref": "INC-0054",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0055",
+    "incident_ref": "INC-0055",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0056",
+    "incident_ref": "INC-0056",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0057",
+    "incident_ref": "INC-0057",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0058",
+    "incident_ref": "INC-0058",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0059",
+    "incident_ref": "INC-0059",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0060",
+    "incident_ref": "INC-0060",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0061",
+    "incident_ref": "INC-0061",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0062",
+    "incident_ref": "INC-0062",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0063",
+    "incident_ref": "INC-0063",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0064",
+    "incident_ref": "INC-0064",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0065",
+    "incident_ref": "INC-0065",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0066",
+    "incident_ref": "INC-0066",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0067",
+    "incident_ref": "INC-0067",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0068",
+    "incident_ref": "INC-0068",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0069",
+    "incident_ref": "INC-0069",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0070",
+    "incident_ref": "INC-0070",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0071",
+    "incident_ref": "INC-0071",
+    "category": "Storm",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0072",
+    "incident_ref": "INC-0072",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0073",
+    "incident_ref": "INC-0073",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0074",
+    "incident_ref": "INC-0074",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0075",
+    "incident_ref": "INC-0075",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0076",
+    "incident_ref": "INC-0076",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0077",
+    "incident_ref": "INC-0077",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0078",
+    "incident_ref": "INC-0078",
+    "category": "Storm",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0079",
+    "incident_ref": "INC-0079",
+    "category": "Storm",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0080",
+    "incident_ref": "INC-0080",
+    "category": "Storm",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0081",
+    "incident_ref": "INC-0081",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0082",
+    "incident_ref": "INC-0082",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0083",
+    "incident_ref": "INC-0083",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0084",
+    "incident_ref": "INC-0084",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0085",
+    "incident_ref": "INC-0085",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0086",
+    "incident_ref": "INC-0086",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0087",
+    "incident_ref": "INC-0087",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0088",
+    "incident_ref": "INC-0088",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0089",
+    "incident_ref": "INC-0089",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0090",
+    "incident_ref": "INC-0090",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0091",
+    "incident_ref": "INC-0091",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0092",
+    "incident_ref": "INC-0092",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0093",
+    "incident_ref": "INC-0093",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0094",
+    "incident_ref": "INC-0094",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0095",
+    "incident_ref": "INC-0095",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0096",
+    "incident_ref": "INC-0096",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0097",
+    "incident_ref": "INC-0097",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0098",
+    "incident_ref": "INC-0098",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0099",
+    "incident_ref": "INC-0099",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0100",
+    "incident_ref": "INC-0100",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0101",
+    "incident_ref": "INC-0101",
+    "category": "Earthquake",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0102",
+    "incident_ref": "INC-0102",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0103",
+    "incident_ref": "INC-0103",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0104",
+    "incident_ref": "INC-0104",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0105",
+    "incident_ref": "INC-0105",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0106",
+    "incident_ref": "INC-0106",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0107",
+    "incident_ref": "INC-0107",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0108",
+    "incident_ref": "INC-0108",
+    "category": "Earthquake",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0109",
+    "incident_ref": "INC-0109",
+    "category": "Earthquake",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0110",
+    "incident_ref": "INC-0110",
+    "category": "Earthquake",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0111",
+    "incident_ref": "INC-0111",
+    "category": "Medical Emergency",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0112",
+    "incident_ref": "INC-0112",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0113",
+    "incident_ref": "INC-0113",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0114",
+    "incident_ref": "INC-0114",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0115",
+    "incident_ref": "INC-0115",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0116",
+    "incident_ref": "INC-0116",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0117",
+    "incident_ref": "INC-0117",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0118",
+    "incident_ref": "INC-0118",
+    "category": "Medical Emergency",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0119",
+    "incident_ref": "INC-0119",
+    "category": "Medical Emergency",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0120",
+    "incident_ref": "INC-0120",
+    "category": "Medical Emergency",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0121",
+    "incident_ref": "INC-0121",
+    "category": "Accident",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0122",
+    "incident_ref": "INC-0122",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0123",
+    "incident_ref": "INC-0123",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0124",
+    "incident_ref": "INC-0124",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0125",
+    "incident_ref": "INC-0125",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0126",
+    "incident_ref": "INC-0126",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0127",
+    "incident_ref": "INC-0127",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0128",
+    "incident_ref": "INC-0128",
+    "category": "Accident",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0129",
+    "incident_ref": "INC-0129",
+    "category": "Accident",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0130",
+    "incident_ref": "INC-0130",
+    "category": "Accident",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0131",
+    "incident_ref": "INC-0131",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0132",
+    "incident_ref": "INC-0132",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0133",
+    "incident_ref": "INC-0133",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0134",
+    "incident_ref": "INC-0134",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0135",
+    "incident_ref": "INC-0135",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0136",
+    "incident_ref": "INC-0136",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0137",
+    "incident_ref": "INC-0137",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0138",
+    "incident_ref": "INC-0138",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0139",
+    "incident_ref": "INC-0139",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0140",
+    "incident_ref": "INC-0140",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0141",
+    "incident_ref": "INC-0141",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0142",
+    "incident_ref": "INC-0142",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0143",
+    "incident_ref": "INC-0143",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0144",
+    "incident_ref": "INC-0144",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0145",
+    "incident_ref": "INC-0145",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0146",
+    "incident_ref": "INC-0146",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0147",
+    "incident_ref": "INC-0147",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0148",
+    "incident_ref": "INC-0148",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0149",
+    "incident_ref": "INC-0149",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0150",
+    "incident_ref": "INC-0150",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0151",
+    "incident_ref": "INC-0151",
+    "category": "Storm",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0152",
+    "incident_ref": "INC-0152",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0153",
+    "incident_ref": "INC-0153",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0154",
+    "incident_ref": "INC-0154",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0155",
+    "incident_ref": "INC-0155",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0156",
+    "incident_ref": "INC-0156",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0157",
+    "incident_ref": "INC-0157",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0158",
+    "incident_ref": "INC-0158",
+    "category": "Storm",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0159",
+    "incident_ref": "INC-0159",
+    "category": "Storm",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0160",
+    "incident_ref": "INC-0160",
+    "category": "Storm",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0161",
+    "incident_ref": "INC-0161",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0162",
+    "incident_ref": "INC-0162",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0163",
+    "incident_ref": "INC-0163",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0164",
+    "incident_ref": "INC-0164",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0165",
+    "incident_ref": "INC-0165",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0166",
+    "incident_ref": "INC-0166",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0167",
+    "incident_ref": "INC-0167",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0168",
+    "incident_ref": "INC-0168",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0169",
+    "incident_ref": "INC-0169",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0170",
+    "incident_ref": "INC-0170",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0171",
+    "incident_ref": "INC-0171",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0172",
+    "incident_ref": "INC-0172",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0173",
+    "incident_ref": "INC-0173",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0174",
+    "incident_ref": "INC-0174",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0175",
+    "incident_ref": "INC-0175",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0176",
+    "incident_ref": "INC-0176",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0177",
+    "incident_ref": "INC-0177",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0178",
+    "incident_ref": "INC-0178",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0179",
+    "incident_ref": "INC-0179",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0180",
+    "incident_ref": "INC-0180",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0181",
+    "incident_ref": "INC-0181",
+    "category": "Earthquake",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0182",
+    "incident_ref": "INC-0182",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0183",
+    "incident_ref": "INC-0183",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0184",
+    "incident_ref": "INC-0184",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0185",
+    "incident_ref": "INC-0185",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0186",
+    "incident_ref": "INC-0186",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0187",
+    "incident_ref": "INC-0187",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0188",
+    "incident_ref": "INC-0188",
+    "category": "Earthquake",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0189",
+    "incident_ref": "INC-0189",
+    "category": "Earthquake",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0190",
+    "incident_ref": "INC-0190",
+    "category": "Earthquake",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0191",
+    "incident_ref": "INC-0191",
+    "category": "Medical Emergency",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0192",
+    "incident_ref": "INC-0192",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0193",
+    "incident_ref": "INC-0193",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0194",
+    "incident_ref": "INC-0194",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0195",
+    "incident_ref": "INC-0195",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0196",
+    "incident_ref": "INC-0196",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0197",
+    "incident_ref": "INC-0197",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0198",
+    "incident_ref": "INC-0198",
+    "category": "Medical Emergency",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0199",
+    "incident_ref": "INC-0199",
+    "category": "Medical Emergency",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0200",
+    "incident_ref": "INC-0200",
+    "category": "Medical Emergency",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0201",
+    "incident_ref": "INC-0201",
+    "category": "Accident",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0202",
+    "incident_ref": "INC-0202",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0203",
+    "incident_ref": "INC-0203",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0204",
+    "incident_ref": "INC-0204",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0205",
+    "incident_ref": "INC-0205",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0206",
+    "incident_ref": "INC-0206",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0207",
+    "incident_ref": "INC-0207",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0208",
+    "incident_ref": "INC-0208",
+    "category": "Accident",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0209",
+    "incident_ref": "INC-0209",
+    "category": "Accident",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0210",
+    "incident_ref": "INC-0210",
+    "category": "Accident",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0211",
+    "incident_ref": "INC-0211",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0212",
+    "incident_ref": "INC-0212",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0213",
+    "incident_ref": "INC-0213",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0214",
+    "incident_ref": "INC-0214",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0215",
+    "incident_ref": "INC-0215",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0216",
+    "incident_ref": "INC-0216",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0217",
+    "incident_ref": "INC-0217",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0218",
+    "incident_ref": "INC-0218",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0219",
+    "incident_ref": "INC-0219",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0220",
+    "incident_ref": "INC-0220",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0221",
+    "incident_ref": "INC-0221",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0222",
+    "incident_ref": "INC-0222",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0223",
+    "incident_ref": "INC-0223",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0224",
+    "incident_ref": "INC-0224",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0225",
+    "incident_ref": "INC-0225",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0226",
+    "incident_ref": "INC-0226",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0227",
+    "incident_ref": "INC-0227",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0228",
+    "incident_ref": "INC-0228",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0229",
+    "incident_ref": "INC-0229",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0230",
+    "incident_ref": "INC-0230",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0231",
+    "incident_ref": "INC-0231",
+    "category": "Storm",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0232",
+    "incident_ref": "INC-0232",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0233",
+    "incident_ref": "INC-0233",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0234",
+    "incident_ref": "INC-0234",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0235",
+    "incident_ref": "INC-0235",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0236",
+    "incident_ref": "INC-0236",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0237",
+    "incident_ref": "INC-0237",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0238",
+    "incident_ref": "INC-0238",
+    "category": "Storm",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0239",
+    "incident_ref": "INC-0239",
+    "category": "Storm",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0240",
+    "incident_ref": "INC-0240",
+    "category": "Storm",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0241",
+    "incident_ref": "INC-0241",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0242",
+    "incident_ref": "INC-0242",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0243",
+    "incident_ref": "INC-0243",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0244",
+    "incident_ref": "INC-0244",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0245",
+    "incident_ref": "INC-0245",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0246",
+    "incident_ref": "INC-0246",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0247",
+    "incident_ref": "INC-0247",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0248",
+    "incident_ref": "INC-0248",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0249",
+    "incident_ref": "INC-0249",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0250",
+    "incident_ref": "INC-0250",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0251",
+    "incident_ref": "INC-0251",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0252",
+    "incident_ref": "INC-0252",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0253",
+    "incident_ref": "INC-0253",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0254",
+    "incident_ref": "INC-0254",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0255",
+    "incident_ref": "INC-0255",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0256",
+    "incident_ref": "INC-0256",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0257",
+    "incident_ref": "INC-0257",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0258",
+    "incident_ref": "INC-0258",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0259",
+    "incident_ref": "INC-0259",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0260",
+    "incident_ref": "INC-0260",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0261",
+    "incident_ref": "INC-0261",
+    "category": "Earthquake",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0262",
+    "incident_ref": "INC-0262",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0263",
+    "incident_ref": "INC-0263",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0264",
+    "incident_ref": "INC-0264",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0265",
+    "incident_ref": "INC-0265",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0266",
+    "incident_ref": "INC-0266",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0267",
+    "incident_ref": "INC-0267",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0268",
+    "incident_ref": "INC-0268",
+    "category": "Earthquake",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0269",
+    "incident_ref": "INC-0269",
+    "category": "Earthquake",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0270",
+    "incident_ref": "INC-0270",
+    "category": "Earthquake",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0271",
+    "incident_ref": "INC-0271",
+    "category": "Medical Emergency",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0272",
+    "incident_ref": "INC-0272",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0273",
+    "incident_ref": "INC-0273",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0274",
+    "incident_ref": "INC-0274",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0275",
+    "incident_ref": "INC-0275",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0276",
+    "incident_ref": "INC-0276",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0277",
+    "incident_ref": "INC-0277",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0278",
+    "incident_ref": "INC-0278",
+    "category": "Medical Emergency",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0279",
+    "incident_ref": "INC-0279",
+    "category": "Medical Emergency",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0280",
+    "incident_ref": "INC-0280",
+    "category": "Medical Emergency",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0281",
+    "incident_ref": "INC-0281",
+    "category": "Accident",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0282",
+    "incident_ref": "INC-0282",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0283",
+    "incident_ref": "INC-0283",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0284",
+    "incident_ref": "INC-0284",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0285",
+    "incident_ref": "INC-0285",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0286",
+    "incident_ref": "INC-0286",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0287",
+    "incident_ref": "INC-0287",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0288",
+    "incident_ref": "INC-0288",
+    "category": "Accident",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0289",
+    "incident_ref": "INC-0289",
+    "category": "Accident",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0290",
+    "incident_ref": "INC-0290",
+    "category": "Accident",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0291",
+    "incident_ref": "INC-0291",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0292",
+    "incident_ref": "INC-0292",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0293",
+    "incident_ref": "INC-0293",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0294",
+    "incident_ref": "INC-0294",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0295",
+    "incident_ref": "INC-0295",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0296",
+    "incident_ref": "INC-0296",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0297",
+    "incident_ref": "INC-0297",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0298",
+    "incident_ref": "INC-0298",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0299",
+    "incident_ref": "INC-0299",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0300",
+    "incident_ref": "INC-0300",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0301",
+    "incident_ref": "INC-0301",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0302",
+    "incident_ref": "INC-0302",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0303",
+    "incident_ref": "INC-0303",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0304",
+    "incident_ref": "INC-0304",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0305",
+    "incident_ref": "INC-0305",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0306",
+    "incident_ref": "INC-0306",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0307",
+    "incident_ref": "INC-0307",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0308",
+    "incident_ref": "INC-0308",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0309",
+    "incident_ref": "INC-0309",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0310",
+    "incident_ref": "INC-0310",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0311",
+    "incident_ref": "INC-0311",
+    "category": "Storm",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0312",
+    "incident_ref": "INC-0312",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0313",
+    "incident_ref": "INC-0313",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0314",
+    "incident_ref": "INC-0314",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0315",
+    "incident_ref": "INC-0315",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0316",
+    "incident_ref": "INC-0316",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0317",
+    "incident_ref": "INC-0317",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0318",
+    "incident_ref": "INC-0318",
+    "category": "Storm",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0319",
+    "incident_ref": "INC-0319",
+    "category": "Storm",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0320",
+    "incident_ref": "INC-0320",
+    "category": "Storm",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0321",
+    "incident_ref": "INC-0321",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0322",
+    "incident_ref": "INC-0322",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0323",
+    "incident_ref": "INC-0323",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0324",
+    "incident_ref": "INC-0324",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0325",
+    "incident_ref": "INC-0325",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0326",
+    "incident_ref": "INC-0326",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0327",
+    "incident_ref": "INC-0327",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0328",
+    "incident_ref": "INC-0328",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0329",
+    "incident_ref": "INC-0329",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0330",
+    "incident_ref": "INC-0330",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0331",
+    "incident_ref": "INC-0331",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0332",
+    "incident_ref": "INC-0332",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0333",
+    "incident_ref": "INC-0333",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0334",
+    "incident_ref": "INC-0334",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0335",
+    "incident_ref": "INC-0335",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0336",
+    "incident_ref": "INC-0336",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0337",
+    "incident_ref": "INC-0337",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0338",
+    "incident_ref": "INC-0338",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0339",
+    "incident_ref": "INC-0339",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0340",
+    "incident_ref": "INC-0340",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0341",
+    "incident_ref": "INC-0341",
+    "category": "Earthquake",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0342",
+    "incident_ref": "INC-0342",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0343",
+    "incident_ref": "INC-0343",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0344",
+    "incident_ref": "INC-0344",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0345",
+    "incident_ref": "INC-0345",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0346",
+    "incident_ref": "INC-0346",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0347",
+    "incident_ref": "INC-0347",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0348",
+    "incident_ref": "INC-0348",
+    "category": "Earthquake",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0349",
+    "incident_ref": "INC-0349",
+    "category": "Earthquake",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0350",
+    "incident_ref": "INC-0350",
+    "category": "Earthquake",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0351",
+    "incident_ref": "INC-0351",
+    "category": "Medical Emergency",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0352",
+    "incident_ref": "INC-0352",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0353",
+    "incident_ref": "INC-0353",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0354",
+    "incident_ref": "INC-0354",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0355",
+    "incident_ref": "INC-0355",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0356",
+    "incident_ref": "INC-0356",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0357",
+    "incident_ref": "INC-0357",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0358",
+    "incident_ref": "INC-0358",
+    "category": "Medical Emergency",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0359",
+    "incident_ref": "INC-0359",
+    "category": "Medical Emergency",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0360",
+    "incident_ref": "INC-0360",
+    "category": "Medical Emergency",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0361",
+    "incident_ref": "INC-0361",
+    "category": "Accident",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0362",
+    "incident_ref": "INC-0362",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0363",
+    "incident_ref": "INC-0363",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0364",
+    "incident_ref": "INC-0364",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0365",
+    "incident_ref": "INC-0365",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0366",
+    "incident_ref": "INC-0366",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0367",
+    "incident_ref": "INC-0367",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0368",
+    "incident_ref": "INC-0368",
+    "category": "Accident",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0369",
+    "incident_ref": "INC-0369",
+    "category": "Accident",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0370",
+    "incident_ref": "INC-0370",
+    "category": "Accident",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0371",
+    "incident_ref": "INC-0371",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0372",
+    "incident_ref": "INC-0372",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0373",
+    "incident_ref": "INC-0373",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0374",
+    "incident_ref": "INC-0374",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0375",
+    "incident_ref": "INC-0375",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0376",
+    "incident_ref": "INC-0376",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0377",
+    "incident_ref": "INC-0377",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0378",
+    "incident_ref": "INC-0378",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0379",
+    "incident_ref": "INC-0379",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0380",
+    "incident_ref": "INC-0380",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0381",
+    "incident_ref": "INC-0381",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0382",
+    "incident_ref": "INC-0382",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0383",
+    "incident_ref": "INC-0383",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0384",
+    "incident_ref": "INC-0384",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0385",
+    "incident_ref": "INC-0385",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0386",
+    "incident_ref": "INC-0386",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0387",
+    "incident_ref": "INC-0387",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0388",
+    "incident_ref": "INC-0388",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0389",
+    "incident_ref": "INC-0389",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0390",
+    "incident_ref": "INC-0390",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0391",
+    "incident_ref": "INC-0391",
+    "category": "Storm",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0392",
+    "incident_ref": "INC-0392",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0393",
+    "incident_ref": "INC-0393",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0394",
+    "incident_ref": "INC-0394",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0395",
+    "incident_ref": "INC-0395",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0396",
+    "incident_ref": "INC-0396",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0397",
+    "incident_ref": "INC-0397",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0398",
+    "incident_ref": "INC-0398",
+    "category": "Storm",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0399",
+    "incident_ref": "INC-0399",
+    "category": "Storm",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0400",
+    "incident_ref": "INC-0400",
+    "category": "Storm",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0401",
+    "incident_ref": "INC-0401",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0402",
+    "incident_ref": "INC-0402",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0403",
+    "incident_ref": "INC-0403",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0404",
+    "incident_ref": "INC-0404",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0405",
+    "incident_ref": "INC-0405",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0406",
+    "incident_ref": "INC-0406",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0407",
+    "incident_ref": "INC-0407",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0408",
+    "incident_ref": "INC-0408",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0409",
+    "incident_ref": "INC-0409",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0410",
+    "incident_ref": "INC-0410",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0411",
+    "incident_ref": "INC-0411",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0412",
+    "incident_ref": "INC-0412",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0413",
+    "incident_ref": "INC-0413",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0414",
+    "incident_ref": "INC-0414",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0415",
+    "incident_ref": "INC-0415",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0416",
+    "incident_ref": "INC-0416",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0417",
+    "incident_ref": "INC-0417",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0418",
+    "incident_ref": "INC-0418",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0419",
+    "incident_ref": "INC-0419",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0420",
+    "incident_ref": "INC-0420",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0421",
+    "incident_ref": "INC-0421",
+    "category": "Earthquake",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0422",
+    "incident_ref": "INC-0422",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0423",
+    "incident_ref": "INC-0423",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0424",
+    "incident_ref": "INC-0424",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0425",
+    "incident_ref": "INC-0425",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0426",
+    "incident_ref": "INC-0426",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0427",
+    "incident_ref": "INC-0427",
+    "category": "Earthquake",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0428",
+    "incident_ref": "INC-0428",
+    "category": "Earthquake",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0429",
+    "incident_ref": "INC-0429",
+    "category": "Earthquake",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0430",
+    "incident_ref": "INC-0430",
+    "category": "Earthquake",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0431",
+    "incident_ref": "INC-0431",
+    "category": "Medical Emergency",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0432",
+    "incident_ref": "INC-0432",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0433",
+    "incident_ref": "INC-0433",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0434",
+    "incident_ref": "INC-0434",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0435",
+    "incident_ref": "INC-0435",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0436",
+    "incident_ref": "INC-0436",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0437",
+    "incident_ref": "INC-0437",
+    "category": "Medical Emergency",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0438",
+    "incident_ref": "INC-0438",
+    "category": "Medical Emergency",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0439",
+    "incident_ref": "INC-0439",
+    "category": "Medical Emergency",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0440",
+    "incident_ref": "INC-0440",
+    "category": "Medical Emergency",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0441",
+    "incident_ref": "INC-0441",
+    "category": "Accident",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0442",
+    "incident_ref": "INC-0442",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0443",
+    "incident_ref": "INC-0443",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0444",
+    "incident_ref": "INC-0444",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0445",
+    "incident_ref": "INC-0445",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0446",
+    "incident_ref": "INC-0446",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0447",
+    "incident_ref": "INC-0447",
+    "category": "Accident",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0448",
+    "incident_ref": "INC-0448",
+    "category": "Accident",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0449",
+    "incident_ref": "INC-0449",
+    "category": "Accident",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0450",
+    "incident_ref": "INC-0450",
+    "category": "Accident",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Ambulance",
+    "expected_recommendations": [
+      "Ambulance",
+      "Rescue Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0451",
+    "incident_ref": "INC-0451",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0452",
+    "incident_ref": "INC-0452",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0453",
+    "incident_ref": "INC-0453",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0454",
+    "incident_ref": "INC-0454",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0455",
+    "incident_ref": "INC-0455",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0456",
+    "incident_ref": "INC-0456",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0457",
+    "incident_ref": "INC-0457",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0458",
+    "incident_ref": "INC-0458",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0459",
+    "incident_ref": "INC-0459",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0460",
+    "incident_ref": "INC-0460",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0461",
+    "incident_ref": "INC-0461",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0462",
+    "incident_ref": "INC-0462",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0463",
+    "incident_ref": "INC-0463",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0464",
+    "incident_ref": "INC-0464",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0465",
+    "incident_ref": "INC-0465",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0466",
+    "incident_ref": "INC-0466",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0467",
+    "incident_ref": "INC-0467",
+    "category": "Unclassified",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0468",
+    "incident_ref": "INC-0468",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0469",
+    "incident_ref": "INC-0469",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0470",
+    "incident_ref": "INC-0470",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0471",
+    "incident_ref": "INC-0471",
+    "category": "Storm",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0472",
+    "incident_ref": "INC-0472",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0473",
+    "incident_ref": "INC-0473",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0474",
+    "incident_ref": "INC-0474",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0475",
+    "incident_ref": "INC-0475",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0476",
+    "incident_ref": "INC-0476",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0477",
+    "incident_ref": "INC-0477",
+    "category": "Storm",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0478",
+    "incident_ref": "INC-0478",
+    "category": "Storm",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0479",
+    "incident_ref": "INC-0479",
+    "category": "Storm",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0480",
+    "incident_ref": "INC-0480",
+    "category": "Storm",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Medical Team"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0481",
+    "incident_ref": "INC-0481",
+    "category": "Flood",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0482",
+    "incident_ref": "INC-0482",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0483",
+    "incident_ref": "INC-0483",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0484",
+    "incident_ref": "INC-0484",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0485",
+    "incident_ref": "INC-0485",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0486",
+    "incident_ref": "INC-0486",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0487",
+    "incident_ref": "INC-0487",
+    "category": "Flood",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0488",
+    "incident_ref": "INC-0488",
+    "category": "Flood",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0489",
+    "incident_ref": "INC-0489",
+    "category": "Flood",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0490",
+    "incident_ref": "INC-0490",
+    "category": "Flood",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [
+      "Rescue Team",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0491",
+    "incident_ref": "INC-0491",
+    "category": "Fire",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0492",
+    "incident_ref": "INC-0492",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0493",
+    "incident_ref": "INC-0493",
+    "category": "Unclassified",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0494",
+    "incident_ref": "INC-0494",
+    "category": "Unclassified",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0495",
+    "incident_ref": "INC-0495",
+    "category": "Unclassified",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  },
+  {
+    "id": "ALLOC-0496",
+    "incident_ref": "INC-0496",
+    "category": "Unclassified",
+    "fixture_state": "Available",
+    "fixture_team_kind": "Rescue Team",
+    "expected_recommendations": [],
+    "expected_confirmation": "201 after operator confirmation"
+  },
+  {
+    "id": "ALLOC-0497",
+    "incident_ref": "INC-0497",
+    "category": "Fire",
+    "fixture_state": "Unavailable",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0498",
+    "incident_ref": "INC-0498",
+    "category": "Fire",
+    "fixture_state": "Resolved",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "409 and no new assignment"
+  },
+  {
+    "id": "ALLOC-0499",
+    "incident_ref": "INC-0499",
+    "category": "Fire",
+    "fixture_state": "No team selected",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "UI confirmation disabled"
+  },
+  {
+    "id": "ALLOC-0500",
+    "incident_ref": "INC-0500",
+    "category": "Fire",
+    "fixture_state": "Concurrent claim",
+    "fixture_team_kind": "Fire Truck",
+    "expected_recommendations": [
+      "Fire Truck",
+      "Ambulance"
+    ],
+    "expected_confirmation": "one 201 and one 409 against one available team"
+  }
+]

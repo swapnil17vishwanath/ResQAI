@@ -1,0 +1,14 @@
+{
+  "lane": "Windows loopback SQLite health-only smoke",
+  "route": "/api/health",
+  "workers": 3,
+  "requests": 30,
+  "successful": 30,
+  "success_pct": 100.0,
+  "median_ms": 3.982,
+  "p95_ms": 38.491,
+  "p99_ms": 39.005,
+  "headers_p95_ms": 38.385,
+  "requests_per_second": 324.15,
+  "production_capacity_inferred": false
+}

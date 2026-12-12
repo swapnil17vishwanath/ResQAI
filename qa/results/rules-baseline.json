@@ -1,0 +1,9 @@
+{
+  "lane": "in-process sequential rules; no network, live AI or database",
+  "case_counts": {
+    "severity": 500,
+    "workflows": 500
+  },
+  "failures": [],
+  "median_workflow_ms": 0.02
+}

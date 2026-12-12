@@ -1,0 +1,50 @@
+rule_files:
+  - ../../infra/alerts.yml
+evaluation_interval: 15s
+tests:
+  - interval: 15s
+    input_series:
+      - series: 'up{job="resqai",instance="backend:8000"}'
+        values: '1 0x16'
+    alert_rule_test:
+      - eval_time: 1m
+        alertname: ResQAIApiUnavailable
+        exp_alerts: []
+      - eval_time: 3m
+        alertname: ResQAIApiUnavailable
+        exp_alerts:
+          - exp_labels:
+              job: resqai
+              instance: "backend:8000"
+            exp_annotations:
+              summary: ResQAI metrics endpoint is unavailable
+  - interval: 15s
+    input_series:
+      - series: 'up{job="resqai",instance="backend:8000"}'
+        values: '0x12 1x8'
+    alert_rule_test:
+      - eval_time: 4m
+        alertname: ResQAIApiUnavailable
+        exp_alerts: []
+  - interval: 15s
+    input_series:
+      - series: 'resqai_agent_runs_total{node="incident_analyzer",outcome="error"}'
+        values: '0 1+1x16'
+    alert_rule_test:
+      - eval_time: 3m
+        alertname: ResQAIAgentFailures
+        exp_alerts:
+          - exp_labels: {}
+            exp_annotations:
+              summary: ResQAI agent workflows repeatedly failed
+  - interval: 15s
+    input_series:
+      - series: 'resqai_http_requests_total{method="GET",status="503"}'
+        values: '0 2+2x16'
+    alert_rule_test:
+      - eval_time: 3m
+        alertname: ResQAIServerErrors
+        exp_alerts:
+          - exp_labels: {}
+            exp_annotations:
+              summary: ResQAI returned multiple server errors

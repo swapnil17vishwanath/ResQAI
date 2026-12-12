@@ -1,0 +1,3002 @@
+[
+  {
+    "test_id": "SEC-01-01",
+    "control": "Authentication",
+    "surface": "session identity",
+    "scenario": "Require an authenticated session for private state for session identity.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-02",
+    "control": "Authentication",
+    "surface": "configuration",
+    "scenario": "Require an authenticated session for private state for configuration.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-03",
+    "control": "Authentication",
+    "surface": "accounts",
+    "scenario": "Require an authenticated session for private state for accounts.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-04",
+    "control": "Authentication",
+    "surface": "audit",
+    "scenario": "Require an authenticated session for private state for audit.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-05",
+    "control": "Authentication",
+    "surface": "incident feed",
+    "scenario": "Require an authenticated session for private state for incident feed.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-06",
+    "control": "Authentication",
+    "surface": "incident details",
+    "scenario": "Require an authenticated session for private state for incident details.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-07",
+    "control": "Authentication",
+    "surface": "resources",
+    "scenario": "Require an authenticated session for private state for resources.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-08",
+    "control": "Authentication",
+    "surface": "incident creation",
+    "scenario": "Require an authenticated session for private state for incident creation.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-09",
+    "control": "Authentication",
+    "surface": "team assignment",
+    "scenario": "Require an authenticated session for private state for team assignment.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-01-10",
+    "control": "Authentication",
+    "surface": "report retrieval",
+    "scenario": "Require an authenticated session for private state for report retrieval.",
+    "fixture_or_review_input": "Use a guest session with a normal documented request",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a guest session with a normal documented request.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "401 and no account or incident contents",
+    "risk": "High",
+    "remediation": "Require the account dependency on the private router"
+  },
+  {
+    "test_id": "SEC-02-01",
+    "control": "Role authorization",
+    "surface": "list accounts",
+    "scenario": "Verify a citizen cannot perform staff operations for list accounts.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-02",
+    "control": "Role authorization",
+    "surface": "create account",
+    "scenario": "Verify a citizen cannot perform staff operations for create account.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-03",
+    "control": "Role authorization",
+    "surface": "read audit",
+    "scenario": "Verify a citizen cannot perform staff operations for read audit.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-04",
+    "control": "Role authorization",
+    "surface": "update incident status",
+    "scenario": "Verify a citizen cannot perform staff operations for update incident status.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-05",
+    "control": "Role authorization",
+    "surface": "delete incident",
+    "scenario": "Verify a citizen cannot perform staff operations for delete incident.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-06",
+    "control": "Role authorization",
+    "surface": "analyze an owned incident",
+    "scenario": "Verify a citizen cannot perform staff operations for analyze an owned incident.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-07",
+    "control": "Role authorization",
+    "surface": "assign a team to an owned incident",
+    "scenario": "Verify a citizen cannot perform staff operations for assign a team to an owned incident.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-08",
+    "control": "Role authorization",
+    "surface": "generate an owned incident's report",
+    "scenario": "Verify a citizen cannot perform staff operations for generate an owned incident's report.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-09",
+    "control": "Role authorization",
+    "surface": "register a team",
+    "scenario": "Verify a citizen cannot perform staff operations for register a team.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-02-10",
+    "control": "Role authorization",
+    "surface": "update a team",
+    "scenario": "Verify a citizen cannot perform staff operations for update a team.",
+    "fixture_or_review_input": "Use a legitimate citizen session with conforming synthetic data",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use a legitimate citizen session with conforming synthetic data.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "403 and no state change",
+    "risk": "High",
+    "remediation": "Enforce operator or administrator authorization server-side"
+  },
+  {
+    "test_id": "SEC-03-01",
+    "control": "Ownership isolation",
+    "surface": "incident list",
+    "scenario": "Scope records and related content to the authenticated citizen for incident list.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-02",
+    "control": "Ownership isolation",
+    "surface": "incident details",
+    "scenario": "Scope records and related content to the authenticated citizen for incident details.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-03",
+    "control": "Ownership isolation",
+    "surface": "photo download",
+    "scenario": "Scope records and related content to the authenticated citizen for photo download.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-04",
+    "control": "Ownership isolation",
+    "surface": "photo upload",
+    "scenario": "Scope records and related content to the authenticated citizen for photo upload.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-05",
+    "control": "Ownership isolation",
+    "surface": "map markers",
+    "scenario": "Scope records and related content to the authenticated citizen for map markers.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-06",
+    "control": "Ownership isolation",
+    "surface": "dashboard totals",
+    "scenario": "Scope records and related content to the authenticated citizen for dashboard totals.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-07",
+    "control": "Ownership isolation",
+    "surface": "recent incidents",
+    "scenario": "Scope records and related content to the authenticated citizen for recent incidents.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-08",
+    "control": "Ownership isolation",
+    "surface": "search results",
+    "scenario": "Scope records and related content to the authenticated citizen for search results.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-09",
+    "control": "Ownership isolation",
+    "surface": "report center",
+    "scenario": "Scope records and related content to the authenticated citizen for report center.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-03-10",
+    "control": "Ownership isolation",
+    "surface": "live feed after invalidation",
+    "scenario": "Scope records and related content to the authenticated citizen for live feed after invalidation.",
+    "fixture_or_review_input": "Use separate synthetic citizen accounts and request the ordinary UI or API resource",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use separate synthetic citizen accounts and request the ordinary UI or API resource.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Private owner data is absent; direct private record reads return 404",
+    "risk": "High",
+    "remediation": "Apply record ownership before reading or writing related data"
+  },
+  {
+    "test_id": "SEC-04-01",
+    "control": "Session validation",
+    "surface": "no session",
+    "scenario": "Verify session verifier rejects invalid fixture states for no session.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-02",
+    "control": "Session validation",
+    "surface": "expired session",
+    "scenario": "Verify session verifier rejects invalid fixture states for expired session.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-03",
+    "control": "Session validation",
+    "surface": "wrong issuer",
+    "scenario": "Verify session verifier rejects invalid fixture states for wrong issuer.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-04",
+    "control": "Session validation",
+    "surface": "absent subject",
+    "scenario": "Verify session verifier rejects invalid fixture states for absent subject.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-05",
+    "control": "Session validation",
+    "surface": "absent expiry",
+    "scenario": "Verify session verifier rejects invalid fixture states for absent expiry.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-06",
+    "control": "Session validation",
+    "surface": "absent issuer",
+    "scenario": "Verify session verifier rejects invalid fixture states for absent issuer.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-07",
+    "control": "Session validation",
+    "surface": "unknown account",
+    "scenario": "Verify session verifier rejects invalid fixture states for unknown account.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-08",
+    "control": "Session validation",
+    "surface": "deleted account",
+    "scenario": "Verify session verifier rejects invalid fixture states for deleted account.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-09",
+    "control": "Session validation",
+    "surface": "not-yet-valid session",
+    "scenario": "Verify session verifier rejects invalid fixture states for not-yet-valid session.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-04-10",
+    "control": "Session validation",
+    "surface": "non-numeric subject",
+    "scenario": "Verify session verifier rejects invalid fixture states for non-numeric subject.",
+    "fixture_or_review_input": "Pass a test-issued session state to the verifier in isolated unit tests",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Pass a test-issued session state to the verifier in isolated unit tests.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid states return 401; verifier never grants staff access on malformed claims",
+    "risk": "High",
+    "remediation": "Require current account lookup and HS256 with required claims"
+  },
+  {
+    "test_id": "SEC-05-01",
+    "control": "Session lifecycle",
+    "surface": "successful login",
+    "scenario": "Observe session data at legitimate lifecycle transitions for successful login.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-02",
+    "control": "Session lifecycle",
+    "surface": "failed login",
+    "scenario": "Observe session data at legitimate lifecycle transitions for failed login.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-03",
+    "control": "Session lifecycle",
+    "surface": "citizen signup",
+    "scenario": "Observe session data at legitimate lifecycle transitions for citizen signup.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-04",
+    "control": "Session lifecycle",
+    "surface": "duplicate signup",
+    "scenario": "Observe session data at legitimate lifecycle transitions for duplicate signup.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-05",
+    "control": "Session lifecycle",
+    "surface": "logout",
+    "scenario": "Observe session data at legitimate lifecycle transitions for logout.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-06",
+    "control": "Session lifecycle",
+    "surface": "login as a second account",
+    "scenario": "Observe session data at legitimate lifecycle transitions for login as a second account.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-07",
+    "control": "Session lifecycle",
+    "surface": "expiry",
+    "scenario": "Observe session data at legitimate lifecycle transitions for expiry.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-08",
+    "control": "Session lifecycle",
+    "surface": "HTTPS cookie transfer",
+    "scenario": "Observe session data at legitimate lifecycle transitions for HTTPS cookie transfer.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-09",
+    "control": "Session lifecycle",
+    "surface": "HTTP deployment configuration",
+    "scenario": "Observe session data at legitimate lifecycle transitions for HTTP deployment configuration.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-05-10",
+    "control": "Session lifecycle",
+    "surface": "session reload",
+    "scenario": "Observe session data at legitimate lifecycle transitions for session reload.",
+    "fixture_or_review_input": "Inspect response headers, cookie attributes and local storage",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect response headers, cookie attributes and local storage.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Session is HttpOnly, SameSite Strict, bounded and Secure on HTTPS; no JWT in JS-accessible storage",
+    "risk": "High",
+    "remediation": "Keep JWTs in protected cookies and apply logout policy"
+  },
+  {
+    "test_id": "SEC-06-01",
+    "control": "Request origin",
+    "surface": "register",
+    "scenario": "Enforce configured origin before mutation for register.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-02",
+    "control": "Request origin",
+    "surface": "login",
+    "scenario": "Enforce configured origin before mutation for login.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-03",
+    "control": "Request origin",
+    "surface": "logout",
+    "scenario": "Enforce configured origin before mutation for logout.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-04",
+    "control": "Request origin",
+    "surface": "create incident",
+    "scenario": "Enforce configured origin before mutation for create incident.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-05",
+    "control": "Request origin",
+    "surface": "update incident",
+    "scenario": "Enforce configured origin before mutation for update incident.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-06",
+    "control": "Request origin",
+    "surface": "delete incident",
+    "scenario": "Enforce configured origin before mutation for delete incident.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-07",
+    "control": "Request origin",
+    "surface": "upload photo",
+    "scenario": "Enforce configured origin before mutation for upload photo.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-08",
+    "control": "Request origin",
+    "surface": "analyze",
+    "scenario": "Enforce configured origin before mutation for analyze.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-09",
+    "control": "Request origin",
+    "surface": "allocate",
+    "scenario": "Enforce configured origin before mutation for allocate.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-06-10",
+    "control": "Request origin",
+    "surface": "register team",
+    "scenario": "Enforce configured origin before mutation for register team.",
+    "fixture_or_review_input": "Compare ordinary requests from matching and separately configured synthetic origin",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare ordinary requests from matching and separately configured synthetic origin.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Expected origin permitted; cross-site request rejected without side effects",
+    "risk": "High",
+    "remediation": "Apply origin policy to state-changing routes and verify proxy host handling"
+  },
+  {
+    "test_id": "SEC-07-01",
+    "control": "Input allowlisting",
+    "surface": "registration role",
+    "scenario": "Verify privileged fields come from authenticated context for registration role.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-02",
+    "control": "Input allowlisting",
+    "surface": "registration identity",
+    "scenario": "Verify privileged fields come from authenticated context for registration identity.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-03",
+    "control": "Input allowlisting",
+    "surface": "incident reporter",
+    "scenario": "Verify privileged fields come from authenticated context for incident reporter.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-04",
+    "control": "Input allowlisting",
+    "surface": "incident status",
+    "scenario": "Verify privileged fields come from authenticated context for incident status.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-05",
+    "control": "Input allowlisting",
+    "surface": "incident score",
+    "scenario": "Verify privileged fields come from authenticated context for incident score.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-06",
+    "control": "Input allowlisting",
+    "surface": "incident report",
+    "scenario": "Verify privileged fields come from authenticated context for incident report.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-07",
+    "control": "Input allowlisting",
+    "surface": "incident category",
+    "scenario": "Verify privileged fields come from authenticated context for incident category.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-08",
+    "control": "Input allowlisting",
+    "surface": "assignment actor",
+    "scenario": "Verify privileged fields come from authenticated context for assignment actor.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-09",
+    "control": "Input allowlisting",
+    "surface": "audit actor",
+    "scenario": "Verify privileged fields come from authenticated context for audit actor.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-07-10",
+    "control": "Input allowlisting",
+    "surface": "resource status transition",
+    "scenario": "Verify privileged fields come from authenticated context for resource status transition.",
+    "fixture_or_review_input": "Compare documented input DTOs, handler bindings and stored fields",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Compare documented input DTOs, handler bindings and stored fields.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Role, reporter, approval and audit identity are assigned from trusted context",
+    "risk": "High",
+    "remediation": "Use explicit schema and allowlisted field binding"
+  },
+  {
+    "test_id": "SEC-08-01",
+    "control": "Template rendering",
+    "surface": "incident title",
+    "scenario": "Verify application treats user-controlled text as text for incident title.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-02",
+    "control": "Template rendering",
+    "surface": "incident description",
+    "scenario": "Verify application treats user-controlled text as text for incident description.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-03",
+    "control": "Template rendering",
+    "surface": "incident location",
+    "scenario": "Verify application treats user-controlled text as text for incident location.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-04",
+    "control": "Template rendering",
+    "surface": "report summary",
+    "scenario": "Verify application treats user-controlled text as text for report summary.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-05",
+    "control": "Template rendering",
+    "surface": "map popup",
+    "scenario": "Verify application treats user-controlled text as text for map popup.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-06",
+    "control": "Template rendering",
+    "surface": "resource name",
+    "scenario": "Verify application treats user-controlled text as text for resource name.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-07",
+    "control": "Template rendering",
+    "surface": "account email",
+    "scenario": "Verify application treats user-controlled text as text for account email.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-08",
+    "control": "Template rendering",
+    "surface": "API error message",
+    "scenario": "Verify application treats user-controlled text as text for API error message.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-09",
+    "control": "Template rendering",
+    "surface": "audit action",
+    "scenario": "Verify application treats user-controlled text as text for audit action.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-08-10",
+    "control": "Template rendering",
+    "surface": "incident search",
+    "scenario": "Verify application treats user-controlled text as text for incident search.",
+    "fixture_or_review_input": "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert fixture text containing punctuation and inspect rendered DOM; no executable markup.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Text stays in text nodes and never becomes template or event-handler code",
+    "risk": "High",
+    "remediation": "Keep React text escaping and Leaflet textContent; avoid HTML sinks"
+  },
+  {
+    "test_id": "SEC-09-01",
+    "control": "Database input binding",
+    "surface": "login email",
+    "scenario": "Verify data values do not form executable SQL for login email.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-02",
+    "control": "Database input binding",
+    "surface": "new user email",
+    "scenario": "Verify data values do not form executable SQL for new user email.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-03",
+    "control": "Database input binding",
+    "surface": "incident title",
+    "scenario": "Verify data values do not form executable SQL for incident title.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-04",
+    "control": "Database input binding",
+    "surface": "incident description",
+    "scenario": "Verify data values do not form executable SQL for incident description.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-05",
+    "control": "Database input binding",
+    "surface": "incident location",
+    "scenario": "Verify data values do not form executable SQL for incident location.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-06",
+    "control": "Database input binding",
+    "surface": "incident ID",
+    "scenario": "Verify data values do not form executable SQL for incident ID.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-07",
+    "control": "Database input binding",
+    "surface": "image ID",
+    "scenario": "Verify data values do not form executable SQL for image ID.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-08",
+    "control": "Database input binding",
+    "surface": "team name",
+    "scenario": "Verify data values do not form executable SQL for team name.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-09",
+    "control": "Database input binding",
+    "surface": "team ID",
+    "scenario": "Verify data values do not form executable SQL for team ID.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-09-10",
+    "control": "Database input binding",
+    "surface": "audit filters",
+    "scenario": "Verify data values do not form executable SQL for audit filters.",
+    "fixture_or_review_input": "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review ORM binding and assert inert Unicode and punctuation round trip through the normal contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Parameters remain values; no query structure changes",
+    "risk": "High",
+    "remediation": "Keep parameterized ORM bindings and fixed query structure"
+  },
+  {
+    "test_id": "SEC-10-01",
+    "control": "External destination control",
+    "surface": "OpenAI host",
+    "scenario": "Keep user-provided fields separate from outbound destinations for OpenAI host.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-02",
+    "control": "External destination control",
+    "surface": "Redis host",
+    "scenario": "Keep user-provided fields separate from outbound destinations for Redis host.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-03",
+    "control": "External destination control",
+    "surface": "PostgreSQL host",
+    "scenario": "Keep user-provided fields separate from outbound destinations for PostgreSQL host.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-04",
+    "control": "External destination control",
+    "surface": "OTLP endpoint",
+    "scenario": "Keep user-provided fields separate from outbound destinations for OTLP endpoint.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-05",
+    "control": "External destination control",
+    "surface": "incident description",
+    "scenario": "Keep user-provided fields separate from outbound destinations for incident description.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-06",
+    "control": "External destination control",
+    "surface": "photo filename",
+    "scenario": "Keep user-provided fields separate from outbound destinations for photo filename.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-07",
+    "control": "External destination control",
+    "surface": "map tile origin",
+    "scenario": "Keep user-provided fields separate from outbound destinations for map tile origin.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-08",
+    "control": "External destination control",
+    "surface": "server-side image fetch",
+    "scenario": "Keep user-provided fields separate from outbound destinations for server-side image fetch.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-09",
+    "control": "External destination control",
+    "surface": "proxy upstream",
+    "scenario": "Keep user-provided fields separate from outbound destinations for proxy upstream.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-10-10",
+    "control": "External destination control",
+    "surface": "deployment webhook configuration",
+    "scenario": "Keep user-provided fields separate from outbound destinations for deployment webhook configuration.",
+    "fixture_or_review_input": "Review egress, client construction and mock adapter calls using benign destinations",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review egress, client construction and mock adapter calls using benign destinations.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only deployment-managed destinations are used for server requests",
+    "risk": "High",
+    "remediation": "Use fixed outbound endpoints and an egress allowlist"
+  },
+  {
+    "test_id": "SEC-11-01",
+    "control": "Framing policy",
+    "surface": "login",
+    "scenario": "Verify proxy prevents embedding protected screens for login.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-02",
+    "control": "Framing policy",
+    "surface": "registration",
+    "scenario": "Verify proxy prevents embedding protected screens for registration.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-03",
+    "control": "Framing policy",
+    "surface": "overview",
+    "scenario": "Verify proxy prevents embedding protected screens for overview.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-04",
+    "control": "Framing policy",
+    "surface": "incidents",
+    "scenario": "Verify proxy prevents embedding protected screens for incidents.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-05",
+    "control": "Framing policy",
+    "surface": "new incident",
+    "scenario": "Verify proxy prevents embedding protected screens for new incident.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-06",
+    "control": "Framing policy",
+    "surface": "incident detail",
+    "scenario": "Verify proxy prevents embedding protected screens for incident detail.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-07",
+    "control": "Framing policy",
+    "surface": "live map",
+    "scenario": "Verify proxy prevents embedding protected screens for live map.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-08",
+    "control": "Framing policy",
+    "surface": "reports",
+    "scenario": "Verify proxy prevents embedding protected screens for reports.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-09",
+    "control": "Framing policy",
+    "surface": "team roster",
+    "scenario": "Verify proxy prevents embedding protected screens for team roster.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-11-10",
+    "control": "Framing policy",
+    "surface": "administration",
+    "scenario": "Verify proxy prevents embedding protected screens for administration.",
+    "fixture_or_review_input": "Inspect normal response security headers through Nginx",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect normal response security headers through Nginx.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Protected frontend response contains X-Frame-Options DENY or stricter frame-ancestors policy",
+    "risk": "Medium",
+    "remediation": "Set framing controls at the shared edge"
+  },
+  {
+    "test_id": "SEC-12-01",
+    "control": "Path and process boundaries",
+    "surface": "image upload",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for image upload.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-02",
+    "control": "Path and process boundaries",
+    "surface": "image retrieval",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for image retrieval.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-03",
+    "control": "Path and process boundaries",
+    "surface": "user email",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for user email.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-04",
+    "control": "Path and process boundaries",
+    "surface": "report title",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for report title.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-05",
+    "control": "Path and process boundaries",
+    "surface": "team name",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for team name.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-06",
+    "control": "Path and process boundaries",
+    "surface": "CLI image tag",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for CLI image tag.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-07",
+    "control": "Path and process boundaries",
+    "surface": "Docker build context",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for Docker build context.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-08",
+    "control": "Path and process boundaries",
+    "surface": "Alembic command",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for Alembic command.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-09",
+    "control": "Path and process boundaries",
+    "surface": "backup filename",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for backup filename.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-12-10",
+    "control": "Path and process boundaries",
+    "surface": "log output path",
+    "scenario": "Keep external data separate from filesystem paths and process arguments for log output path.",
+    "fixture_or_review_input": "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review storage keys, subprocess call sites, and deploy arguments; use ordinary fixture names.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Images are stored by generated IDs; no shell interprets request text",
+    "risk": "High",
+    "remediation": "Use generated identifiers and argument lists with controlled sources"
+  },
+  {
+    "test_id": "SEC-13-01",
+    "control": "Safe image handling",
+    "surface": "ordinary JPEG",
+    "scenario": "Check decode and media policy without executable payloads for ordinary JPEG.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-02",
+    "control": "Safe image handling",
+    "surface": "ordinary PNG",
+    "scenario": "Check decode and media policy without executable payloads for ordinary PNG.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-03",
+    "control": "Safe image handling",
+    "surface": "ordinary WebP",
+    "scenario": "Check decode and media policy without executable payloads for ordinary WebP.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-04",
+    "control": "Safe image handling",
+    "surface": "plain-text file",
+    "scenario": "Check decode and media policy without executable payloads for plain-text file.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-05",
+    "control": "Safe image handling",
+    "surface": "truncated fixture",
+    "scenario": "Check decode and media policy without executable payloads for truncated fixture.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-06",
+    "control": "Safe image handling",
+    "surface": "5 MiB file boundary",
+    "scenario": "Check decode and media policy without executable payloads for 5 MiB file boundary.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-07",
+    "control": "Safe image handling",
+    "surface": "24-megapixel boundary",
+    "scenario": "Check decode and media policy without executable payloads for 24-megapixel boundary.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-08",
+    "control": "Safe image handling",
+    "surface": "metadata-bearing fixture",
+    "scenario": "Check decode and media policy without executable payloads for metadata-bearing fixture.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-09",
+    "control": "Safe image handling",
+    "surface": "fifth and sixth photo",
+    "scenario": "Check decode and media policy without executable payloads for fifth and sixth photo.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-13-10",
+    "control": "Safe image handling",
+    "surface": "download header",
+    "scenario": "Check decode and media policy without executable payloads for download header.",
+    "fixture_or_review_input": "Use inert synthetic images or plain text with controlled dimensions and length",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use inert synthetic images or plain text with controlled dimensions and length.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid files fail cleanly and valid files are re-encoded with safe headers",
+    "risk": "High",
+    "remediation": "Keep bounded decode, strict actual image format, EXIF stripping and private media serving"
+  },
+  {
+    "test_id": "SEC-14-01",
+    "control": "Rate limits",
+    "surface": "login burst",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for login burst.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-02",
+    "control": "Rate limits",
+    "surface": "login steady rate",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for login steady rate.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-03",
+    "control": "Rate limits",
+    "surface": "registration burst",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for registration burst.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-04",
+    "control": "Rate limits",
+    "surface": "registration steady rate",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for registration steady rate.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-05",
+    "control": "Rate limits",
+    "surface": "shared authentication zone",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for shared authentication zone.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-06",
+    "control": "Rate limits",
+    "surface": "429 retry interval",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for 429 retry interval.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-07",
+    "control": "Rate limits",
+    "surface": "IPv4 client accounting",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for IPv4 client accounting.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-08",
+    "control": "Rate limits",
+    "surface": "IPv6 client accounting",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for IPv6 client accounting.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-09",
+    "control": "Rate limits",
+    "surface": "reverse-proxy client identity",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for reverse-proxy client identity.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-14-10",
+    "control": "Rate limits",
+    "surface": "recovery outside time window",
+    "scenario": "Verify edge policy and recovery in disposable integration fixture for recovery outside time window.",
+    "fixture_or_review_input": "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect Nginx settings using a short test window; observe normal request budget with synthetic accounts.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Approved threshold and 429 behavior hold; service recovers after window",
+    "risk": "Medium",
+    "remediation": "Apply explicit edge limits with trusted client identity"
+  },
+  {
+    "test_id": "SEC-15-01",
+    "control": "WebSocket access",
+    "surface": "valid authenticated connection",
+    "scenario": "Enforce session and approved origin and minimize event content for valid authenticated connection.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-02",
+    "control": "WebSocket access",
+    "surface": "unauthenticated connection",
+    "scenario": "Enforce session and approved origin and minimize event content for unauthenticated connection.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-03",
+    "control": "WebSocket access",
+    "surface": "wrong Origin",
+    "scenario": "Enforce session and approved origin and minimize event content for wrong Origin.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-04",
+    "control": "WebSocket access",
+    "surface": "missing Origin",
+    "scenario": "Enforce session and approved origin and minimize event content for missing Origin.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-05",
+    "control": "WebSocket access",
+    "surface": "invalid session fixture",
+    "scenario": "Enforce session and approved origin and minimize event content for invalid session fixture.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-06",
+    "control": "WebSocket access",
+    "surface": "expired session fixture",
+    "scenario": "Enforce session and approved origin and minimize event content for expired session fixture.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-07",
+    "control": "WebSocket access",
+    "surface": "heartbeat envelope",
+    "scenario": "Enforce session and approved origin and minimize event content for heartbeat envelope.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-08",
+    "control": "WebSocket access",
+    "surface": "incident event envelope",
+    "scenario": "Enforce session and approved origin and minimize event content for incident event envelope.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-09",
+    "control": "WebSocket access",
+    "surface": "assignment event envelope",
+    "scenario": "Enforce session and approved origin and minimize event content for assignment event envelope.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-15-10",
+    "control": "WebSocket access",
+    "surface": "bounded queue",
+    "scenario": "Enforce session and approved origin and minimize event content for bounded queue.",
+    "fixture_or_review_input": "Use test-issued state and documented handshake; review route and client message contract",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Use test-issued state and documented handshake; review route and client message contract.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Invalid clients denied; allowed clients receive event type only",
+    "risk": "High",
+    "remediation": "Check session and origin; refetch authorized records via HTTPS"
+  },
+  {
+    "test_id": "SEC-16-01",
+    "control": "Secret handling",
+    "surface": "JWT secret",
+    "scenario": "Keep credentials out of exported data and logs for JWT secret.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-02",
+    "control": "Secret handling",
+    "surface": "OpenAI key",
+    "scenario": "Keep credentials out of exported data and logs for OpenAI key.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-03",
+    "control": "Secret handling",
+    "surface": "Redis credentials",
+    "scenario": "Keep credentials out of exported data and logs for Redis credentials.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-04",
+    "control": "Secret handling",
+    "surface": "PostgreSQL credentials",
+    "scenario": "Keep credentials out of exported data and logs for PostgreSQL credentials.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-05",
+    "control": "Secret handling",
+    "surface": "password hash",
+    "scenario": "Keep credentials out of exported data and logs for password hash.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-06",
+    "control": "Secret handling",
+    "surface": "session token",
+    "scenario": "Keep credentials out of exported data and logs for session token.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-07",
+    "control": "Secret handling",
+    "surface": "CI token",
+    "scenario": "Keep credentials out of exported data and logs for CI token.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-08",
+    "control": "Secret handling",
+    "surface": "Azure identity settings",
+    "scenario": "Keep credentials out of exported data and logs for Azure identity settings.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-09",
+    "control": "Secret handling",
+    "surface": "Grafana password",
+    "scenario": "Keep credentials out of exported data and logs for Grafana password.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-16-10",
+    "control": "Secret handling",
+    "surface": "bootstrap secret",
+    "scenario": "Keep credentials out of exported data and logs for bootstrap secret.",
+    "fixture_or_review_input": "Review configuration keys and inspect redacted fixture output",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review configuration keys and inspect redacted fixture output.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Secrets absent from browser payloads, metrics, build outputs and logs",
+    "risk": "High",
+    "remediation": "Use protected secret injection and explicit redaction"
+  },
+  {
+    "test_id": "SEC-17-01",
+    "control": "Dependency controls",
+    "surface": "Next.js",
+    "scenario": "Verify release supply-chain controls for Next.js.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-02",
+    "control": "Dependency controls",
+    "surface": "React",
+    "scenario": "Verify release supply-chain controls for React.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-03",
+    "control": "Dependency controls",
+    "surface": "frontend lockfile",
+    "scenario": "Verify release supply-chain controls for frontend lockfile.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-04",
+    "control": "Dependency controls",
+    "surface": "Python lockfile",
+    "scenario": "Verify release supply-chain controls for Python lockfile.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-05",
+    "control": "Dependency controls",
+    "surface": "FastAPI",
+    "scenario": "Verify release supply-chain controls for FastAPI.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-06",
+    "control": "Dependency controls",
+    "surface": "Pillow",
+    "scenario": "Verify release supply-chain controls for Pillow.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-07",
+    "control": "Dependency controls",
+    "surface": "network client",
+    "scenario": "Verify release supply-chain controls for network client.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-08",
+    "control": "Dependency controls",
+    "surface": "container base images",
+    "scenario": "Verify release supply-chain controls for container base images.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-09",
+    "control": "Dependency controls",
+    "surface": "GitHub Actions",
+    "scenario": "Verify release supply-chain controls for GitHub Actions.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-17-10",
+    "control": "Dependency controls",
+    "surface": "database image",
+    "scenario": "Verify release supply-chain controls for database image.",
+    "fixture_or_review_input": "Review pins and run standard advisory scanners against lockfiles",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review pins and run standard advisory scanners against lockfiles.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Supported dependencies and required checks recorded for release",
+    "risk": "High",
+    "remediation": "Pin dependencies and track advisories with approved remediation"
+  },
+  {
+    "test_id": "SEC-18-01",
+    "control": "Data visibility",
+    "surface": "metrics endpoint",
+    "scenario": "Keep sensitive observability and evidence private for metrics endpoint.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-02",
+    "control": "Data visibility",
+    "surface": "API documentation",
+    "scenario": "Keep sensitive observability and evidence private for API documentation.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-03",
+    "control": "Data visibility",
+    "surface": "Grafana dashboards",
+    "scenario": "Keep sensitive observability and evidence private for Grafana dashboards.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-04",
+    "control": "Data visibility",
+    "surface": "OTLP traces",
+    "scenario": "Keep sensitive observability and evidence private for OTLP traces.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-05",
+    "control": "Data visibility",
+    "surface": "asset downloads",
+    "scenario": "Keep sensitive observability and evidence private for asset downloads.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-06",
+    "control": "Data visibility",
+    "surface": "audit endpoint",
+    "scenario": "Keep sensitive observability and evidence private for audit endpoint.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-07",
+    "control": "Data visibility",
+    "surface": "incident photos",
+    "scenario": "Keep sensitive observability and evidence private for incident photos.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-08",
+    "control": "Data visibility",
+    "surface": "browser-facing errors",
+    "scenario": "Keep sensitive observability and evidence private for browser-facing errors.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-09",
+    "control": "Data visibility",
+    "surface": "workflow log",
+    "scenario": "Keep sensitive observability and evidence private for workflow log.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-18-10",
+    "control": "Data visibility",
+    "surface": "OpenAI request storage",
+    "scenario": "Keep sensitive observability and evidence private for OpenAI request storage.",
+    "fixture_or_review_input": "Review normal response body and deployed route exposure",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Review normal response body and deployed route exposure.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Only approved fields appear; admin and internal endpoints require expected boundary",
+    "risk": "High",
+    "remediation": "Reserve internal endpoints for monitoring network and minimize diagnostic fields"
+  },
+  {
+    "test_id": "SEC-19-01",
+    "control": "Error handling",
+    "surface": "account query",
+    "scenario": "Confirm safe failure response at dependency boundaries for account query.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-02",
+    "control": "Error handling",
+    "surface": "incident transaction",
+    "scenario": "Confirm safe failure response at dependency boundaries for incident transaction.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-03",
+    "control": "Error handling",
+    "surface": "image decode",
+    "scenario": "Confirm safe failure response at dependency boundaries for image decode.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-04",
+    "control": "Error handling",
+    "surface": "OpenAI timeout",
+    "scenario": "Confirm safe failure response at dependency boundaries for OpenAI timeout.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-05",
+    "control": "Error handling",
+    "surface": "Redis publish",
+    "scenario": "Confirm safe failure response at dependency boundaries for Redis publish.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-06",
+    "control": "Error handling",
+    "surface": "resource update",
+    "scenario": "Confirm safe failure response at dependency boundaries for resource update.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-07",
+    "control": "Error handling",
+    "surface": "invalid status transition",
+    "scenario": "Confirm safe failure response at dependency boundaries for invalid status transition.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-08",
+    "control": "Error handling",
+    "surface": "database unavailable",
+    "scenario": "Confirm safe failure response at dependency boundaries for database unavailable.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-09",
+    "control": "Error handling",
+    "surface": "agent failure",
+    "scenario": "Confirm safe failure response at dependency boundaries for agent failure.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-19-10",
+    "control": "Error handling",
+    "surface": "proxy upstream timeout",
+    "scenario": "Confirm safe failure response at dependency boundaries for proxy upstream timeout.",
+    "fixture_or_review_input": "Inject synthetic dependency failure at a test seam and inspect errors",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inject synthetic dependency failure at a test seam and inspect errors.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "No stack trace or credential in public response; transaction remains consistent",
+    "risk": "Medium",
+    "remediation": "Return minimal controlled errors and log sanitized diagnostics"
+  },
+  {
+    "test_id": "SEC-20-01",
+    "control": "Availability and integrity",
+    "surface": "database outage",
+    "scenario": "Validate persistence and recovery controls for database outage.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-02",
+    "control": "Availability and integrity",
+    "surface": "Redis outage",
+    "scenario": "Validate persistence and recovery controls for Redis outage.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-03",
+    "control": "Availability and integrity",
+    "surface": "API restart",
+    "scenario": "Validate persistence and recovery controls for API restart.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-04",
+    "control": "Availability and integrity",
+    "surface": "model outage",
+    "scenario": "Validate persistence and recovery controls for model outage.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-05",
+    "control": "Availability and integrity",
+    "surface": "storage read-only",
+    "scenario": "Validate persistence and recovery controls for storage read-only.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-06",
+    "control": "Availability and integrity",
+    "surface": "image repository restore",
+    "scenario": "Validate persistence and recovery controls for image repository restore.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-07",
+    "control": "Availability and integrity",
+    "surface": "duplicate team assignment",
+    "scenario": "Validate persistence and recovery controls for duplicate team assignment.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-08",
+    "control": "Availability and integrity",
+    "surface": "rollback after write failure",
+    "scenario": "Validate persistence and recovery controls for rollback after write failure.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-09",
+    "control": "Availability and integrity",
+    "surface": "restore validation",
+    "scenario": "Validate persistence and recovery controls for restore validation.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  },
+  {
+    "test_id": "SEC-20-10",
+    "control": "Availability and integrity",
+    "surface": "event reconnect",
+    "scenario": "Validate persistence and recovery controls for event reconnect.",
+    "fixture_or_review_input": "Inspect isolated fault drill result and compare before and after durable records",
+    "steps": [
+      "Set up the named surface in a disposable fixture or inspect its source/configuration.",
+      "Inspect isolated fault drill result and compare before and after durable records.",
+      "Compare status, data exposure and side effects to the control expectation."
+    ],
+    "expected_result": "Committed state recovers within agreed objectives and concurrent writes preserve invariants",
+    "risk": "High",
+    "remediation": "Use transaction boundaries, durable volumes, restore drills and explicit operations ownership"
+  }
+]

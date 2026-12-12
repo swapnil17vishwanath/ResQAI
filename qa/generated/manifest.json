@@ -1,0 +1,9 @@
+{
+  "functional.json": 540,
+  "security-controls.json": 200,
+  "agent-scenarios.json": 500,
+  "incidents.json": 1000,
+  "severity.json": 500,
+  "allocations.json": 500,
+  "multi-agent.json": 500
+}

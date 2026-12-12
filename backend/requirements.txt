@@ -1,0 +1,16 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+sqlalchemy>=2.0,<2.1
+psycopg[binary]>=3.2,<4
+alembic>=1.14,<2
+pydantic>=2.10,<3
+PyJWT>=2.10,<3
+pwdlib[argon2]>=0.2,<1
+python-multipart>=0.0.22,<1
+pillow>=12,<13
+langgraph>=1,<2
+openai>=2,<3
+redis>=6,<8
+prometheus-client>=0.22,<1
+opentelemetry-instrumentation-fastapi>=0.60b0,<1
+opentelemetry-exporter-otlp-proto-http>=1.39,<2

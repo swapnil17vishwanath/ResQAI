@@ -1,0 +1,10502 @@
+[
+  {
+    "id": "SEV-0001",
+    "input": {
+      "people": 0,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 0,
+      "severity": "Low",
+      "quarter_points": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0002",
+    "input": {
+      "people": 100,
+      "injuries": 20,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 100,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0003",
+    "input": {
+      "people": 200,
+      "injuries": 50,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 100,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0004",
+    "input": {
+      "people": 98,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 24,
+      "severity": "Low",
+      "quarter_points": [
+        98,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0005",
+    "input": {
+      "people": 100,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 25,
+      "severity": "Low",
+      "quarter_points": [
+        100,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0006",
+    "input": {
+      "people": 104,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 25,
+      "severity": "Low",
+      "quarter_points": [
+        100,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0007",
+    "input": {
+      "people": 99,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 25,
+      "severity": "Low",
+      "quarter_points": [
+        99,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0008",
+    "input": {
+      "people": 95,
+      "injuries": 1,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 26,
+      "severity": "Medium",
+      "quarter_points": [
+        95,
+        7,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0009",
+    "input": {
+      "people": 100,
+      "injuries": 14,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        98,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0010",
+    "input": {
+      "people": 97,
+      "injuries": 10,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 51,
+      "severity": "High",
+      "quarter_points": [
+        97,
+        70,
+        36,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0011",
+    "input": {
+      "people": 100,
+      "injuries": 20,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0012",
+    "input": {
+      "people": 100,
+      "injuries": 20,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 76,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0013",
+    "input": {
+      "people": 13,
+      "injuries": 23,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        13,
+        140,
+        24,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0014",
+    "input": {
+      "people": 53,
+      "injuries": 14,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        53,
+        98,
+        12,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0015",
+    "input": {
+      "people": 125,
+      "injuries": 8,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 47,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        56,
+        12,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0016",
+    "input": {
+      "people": 96,
+      "injuries": 5,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        96,
+        35,
+        36,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0017",
+    "input": {
+      "people": 124,
+      "injuries": 34,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0018",
+    "input": {
+      "people": 139,
+      "injuries": 0,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 36,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        12,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0019",
+    "input": {
+      "people": 147,
+      "injuries": 6,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        42,
+        12,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0020",
+    "input": {
+      "people": 79,
+      "injuries": 23,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        79,
+        140,
+        24,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0021",
+    "input": {
+      "people": 130,
+      "injuries": 9,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        24,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0022",
+    "input": {
+      "people": 96,
+      "injuries": 26,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 81,
+      "severity": "Critical",
+      "quarter_points": [
+        96,
+        140,
+        12,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0023",
+    "input": {
+      "people": 92,
+      "injuries": 29,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        92,
+        140,
+        36,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0024",
+    "input": {
+      "people": 149,
+      "injuries": 23,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 81,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0025",
+    "input": {
+      "people": 110,
+      "injuries": 27,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0026",
+    "input": {
+      "people": 100,
+      "injuries": 12,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        0,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0027",
+    "input": {
+      "people": 31,
+      "injuries": 11,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        31,
+        77,
+        0,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0028",
+    "input": {
+      "people": 108,
+      "injuries": 16,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        112,
+        12,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0029",
+    "input": {
+      "people": 114,
+      "injuries": 18,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        126,
+        12,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0030",
+    "input": {
+      "people": 65,
+      "injuries": 8,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        65,
+        56,
+        12,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0031",
+    "input": {
+      "people": 109,
+      "injuries": 34,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 95,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0032",
+    "input": {
+      "people": 113,
+      "injuries": 14,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        98,
+        36,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0033",
+    "input": {
+      "people": 35,
+      "injuries": 16,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        35,
+        112,
+        60,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0034",
+    "input": {
+      "people": 117,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        0,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0035",
+    "input": {
+      "people": 109,
+      "injuries": 23,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 97,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0036",
+    "input": {
+      "people": 150,
+      "injuries": 32,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0037",
+    "input": {
+      "people": 167,
+      "injuries": 26,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0038",
+    "input": {
+      "people": 2,
+      "injuries": 11,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 29,
+      "severity": "Medium",
+      "quarter_points": [
+        2,
+        77,
+        12,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0039",
+    "input": {
+      "people": 116,
+      "injuries": 2,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        14,
+        36,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0040",
+    "input": {
+      "people": 35,
+      "injuries": 15,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        35,
+        105,
+        0,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0041",
+    "input": {
+      "people": 144,
+      "injuries": 5,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 51,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        60,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0042",
+    "input": {
+      "people": 102,
+      "injuries": 5,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        36,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0043",
+    "input": {
+      "people": 154,
+      "injuries": 13,
+      "location_risk": 3,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        91,
+        36,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0044",
+    "input": {
+      "people": 170,
+      "injuries": 12,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        12,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0045",
+    "input": {
+      "people": 164,
+      "injuries": 8,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 45,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        56,
+        0,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0046",
+    "input": {
+      "people": 144,
+      "injuries": 20,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0047",
+    "input": {
+      "people": 150,
+      "injuries": 9,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        36,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0048",
+    "input": {
+      "people": 70,
+      "injuries": 20,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        70,
+        140,
+        24,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0049",
+    "input": {
+      "people": 30,
+      "injuries": 27,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        30,
+        140,
+        48,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0050",
+    "input": {
+      "people": 148,
+      "injuries": 20,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0051",
+    "input": {
+      "people": 67,
+      "injuries": 4,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        67,
+        28,
+        60,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0052",
+    "input": {
+      "people": 74,
+      "injuries": 6,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        74,
+        42,
+        48,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0053",
+    "input": {
+      "people": 147,
+      "injuries": 2,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        14,
+        36,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0054",
+    "input": {
+      "people": 97,
+      "injuries": 2,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        97,
+        14,
+        60,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0055",
+    "input": {
+      "people": 71,
+      "injuries": 33,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        71,
+        140,
+        0,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0056",
+    "input": {
+      "people": 161,
+      "injuries": 13,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        91,
+        12,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0057",
+    "input": {
+      "people": 112,
+      "injuries": 31,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 94,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0058",
+    "input": {
+      "people": 47,
+      "injuries": 22,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        47,
+        140,
+        12,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0059",
+    "input": {
+      "people": 62,
+      "injuries": 9,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 46,
+      "severity": "Medium",
+      "quarter_points": [
+        62,
+        63,
+        0,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0060",
+    "input": {
+      "people": 24,
+      "injuries": 3,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 36,
+      "severity": "Medium",
+      "quarter_points": [
+        24,
+        21,
+        0,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0061",
+    "input": {
+      "people": 180,
+      "injuries": 5,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 49,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        35,
+        12,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0062",
+    "input": {
+      "people": 63,
+      "injuries": 35,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        63,
+        140,
+        36,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0063",
+    "input": {
+      "people": 96,
+      "injuries": 21,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        96,
+        140,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0064",
+    "input": {
+      "people": 87,
+      "injuries": 3,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 47,
+      "severity": "Medium",
+      "quarter_points": [
+        87,
+        21,
+        12,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0065",
+    "input": {
+      "people": 126,
+      "injuries": 11,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        77,
+        12,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0066",
+    "input": {
+      "people": 35,
+      "injuries": 33,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        35,
+        140,
+        60,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0067",
+    "input": {
+      "people": 11,
+      "injuries": 25,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        11,
+        140,
+        48,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0068",
+    "input": {
+      "people": 25,
+      "injuries": 7,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 46,
+      "severity": "Medium",
+      "quarter_points": [
+        25,
+        49,
+        36,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0069",
+    "input": {
+      "people": 58,
+      "injuries": 1,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 22,
+      "severity": "Low",
+      "quarter_points": [
+        58,
+        7,
+        0,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0070",
+    "input": {
+      "people": 49,
+      "injuries": 11,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        49,
+        77,
+        48,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0071",
+    "input": {
+      "people": 180,
+      "injuries": 4,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        28,
+        0,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0072",
+    "input": {
+      "people": 37,
+      "injuries": 2,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        37,
+        14,
+        60,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0073",
+    "input": {
+      "people": 30,
+      "injuries": 0,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 18,
+      "severity": "Low",
+      "quarter_points": [
+        30,
+        0,
+        24,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0074",
+    "input": {
+      "people": 111,
+      "injuries": 12,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        48,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0075",
+    "input": {
+      "people": 166,
+      "injuries": 29,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 94,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0076",
+    "input": {
+      "people": 27,
+      "injuries": 0,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 35,
+      "severity": "Medium",
+      "quarter_points": [
+        27,
+        0,
+        48,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0077",
+    "input": {
+      "people": 131,
+      "injuries": 29,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0078",
+    "input": {
+      "people": 108,
+      "injuries": 17,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        119,
+        0,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0079",
+    "input": {
+      "people": 169,
+      "injuries": 16,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        112,
+        12,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0080",
+    "input": {
+      "people": 25,
+      "injuries": 3,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 22,
+      "severity": "Low",
+      "quarter_points": [
+        25,
+        21,
+        12,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0081",
+    "input": {
+      "people": 158,
+      "injuries": 35,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0082",
+    "input": {
+      "people": 169,
+      "injuries": 17,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        119,
+        48,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0083",
+    "input": {
+      "people": 144,
+      "injuries": 5,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        0,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0084",
+    "input": {
+      "people": 61,
+      "injuries": 16,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        61,
+        112,
+        12,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0085",
+    "input": {
+      "people": 150,
+      "injuries": 25,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 90,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0086",
+    "input": {
+      "people": 174,
+      "injuries": 33,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 92,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0087",
+    "input": {
+      "people": 135,
+      "injuries": 18,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        24,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0088",
+    "input": {
+      "people": 166,
+      "injuries": 7,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        49,
+        0,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0089",
+    "input": {
+      "people": 140,
+      "injuries": 17,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        119,
+        24,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0090",
+    "input": {
+      "people": 92,
+      "injuries": 19,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        92,
+        133,
+        60,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0091",
+    "input": {
+      "people": 36,
+      "injuries": 21,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        36,
+        140,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0092",
+    "input": {
+      "people": 72,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        72,
+        126,
+        60,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0093",
+    "input": {
+      "people": 10,
+      "injuries": 11,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        10,
+        77,
+        60,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0094",
+    "input": {
+      "people": 71,
+      "injuries": 25,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        71,
+        140,
+        12,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0095",
+    "input": {
+      "people": 157,
+      "injuries": 31,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0096",
+    "input": {
+      "people": 165,
+      "injuries": 30,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0097",
+    "input": {
+      "people": 42,
+      "injuries": 21,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        42,
+        140,
+        0,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0098",
+    "input": {
+      "people": 22,
+      "injuries": 32,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        22,
+        140,
+        24,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0099",
+    "input": {
+      "people": 16,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 7,
+      "severity": "Low",
+      "quarter_points": [
+        16,
+        0,
+        0,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0100",
+    "input": {
+      "people": 114,
+      "injuries": 5,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        12,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0101",
+    "input": {
+      "people": 3,
+      "injuries": 10,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 25,
+      "severity": "Low",
+      "quarter_points": [
+        3,
+        70,
+        12,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0102",
+    "input": {
+      "people": 102,
+      "injuries": 16,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        112,
+        36,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0103",
+    "input": {
+      "people": 42,
+      "injuries": 28,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        42,
+        140,
+        48,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0104",
+    "input": {
+      "people": 115,
+      "injuries": 11,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        0,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0105",
+    "input": {
+      "people": 170,
+      "injuries": 0,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        12,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0106",
+    "input": {
+      "people": 21,
+      "injuries": 27,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        21,
+        140,
+        12,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0107",
+    "input": {
+      "people": 102,
+      "injuries": 27,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0108",
+    "input": {
+      "people": 176,
+      "injuries": 4,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        28,
+        48,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0109",
+    "input": {
+      "people": 133,
+      "injuries": 31,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0110",
+    "input": {
+      "people": 163,
+      "injuries": 5,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 51,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        0,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0111",
+    "input": {
+      "people": 163,
+      "injuries": 9,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        24,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0112",
+    "input": {
+      "people": 11,
+      "injuries": 33,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 47,
+      "severity": "Medium",
+      "quarter_points": [
+        11,
+        140,
+        0,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0113",
+    "input": {
+      "people": 86,
+      "injuries": 16,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        86,
+        112,
+        24,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0114",
+    "input": {
+      "people": 110,
+      "injuries": 0,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        0,
+        60,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0115",
+    "input": {
+      "people": 83,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        83,
+        126,
+        60,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0116",
+    "input": {
+      "people": 75,
+      "injuries": 27,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        75,
+        140,
+        0,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0117",
+    "input": {
+      "people": 2,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 12,
+      "severity": "Low",
+      "quarter_points": [
+        2,
+        0,
+        0,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0118",
+    "input": {
+      "people": 102,
+      "injuries": 16,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        112,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0119",
+    "input": {
+      "people": 159,
+      "injuries": 13,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 57,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        91,
+        0,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0120",
+    "input": {
+      "people": 158,
+      "injuries": 25,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 87,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0121",
+    "input": {
+      "people": 29,
+      "injuries": 6,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 32,
+      "severity": "Medium",
+      "quarter_points": [
+        29,
+        42,
+        48,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0122",
+    "input": {
+      "people": 96,
+      "injuries": 15,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        96,
+        105,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0123",
+    "input": {
+      "people": 58,
+      "injuries": 29,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        58,
+        140,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0124",
+    "input": {
+      "people": 117,
+      "injuries": 30,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0125",
+    "input": {
+      "people": 19,
+      "injuries": 28,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        19,
+        140,
+        12,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0126",
+    "input": {
+      "people": 51,
+      "injuries": 12,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        51,
+        84,
+        36,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0127",
+    "input": {
+      "people": 41,
+      "injuries": 11,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        41,
+        77,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0128",
+    "input": {
+      "people": 122,
+      "injuries": 4,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        28,
+        12,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0129",
+    "input": {
+      "people": 23,
+      "injuries": 24,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        23,
+        140,
+        36,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0130",
+    "input": {
+      "people": 45,
+      "injuries": 13,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        45,
+        91,
+        36,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0131",
+    "input": {
+      "people": 18,
+      "injuries": 35,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        18,
+        140,
+        12,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0132",
+    "input": {
+      "people": 34,
+      "injuries": 1,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        34,
+        7,
+        48,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0133",
+    "input": {
+      "people": 164,
+      "injuries": 20,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0134",
+    "input": {
+      "people": 88,
+      "injuries": 35,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        88,
+        140,
+        36,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0135",
+    "input": {
+      "people": 58,
+      "injuries": 12,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        58,
+        84,
+        24,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0136",
+    "input": {
+      "people": 21,
+      "injuries": 1,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 30,
+      "severity": "Medium",
+      "quarter_points": [
+        21,
+        7,
+        24,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0137",
+    "input": {
+      "people": 112,
+      "injuries": 31,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0138",
+    "input": {
+      "people": 39,
+      "injuries": 28,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 73,
+      "severity": "High",
+      "quarter_points": [
+        39,
+        140,
+        48,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0139",
+    "input": {
+      "people": 124,
+      "injuries": 16,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        112,
+        24,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0140",
+    "input": {
+      "people": 142,
+      "injuries": 18,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 88,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        48,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0141",
+    "input": {
+      "people": 95,
+      "injuries": 13,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        95,
+        91,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0142",
+    "input": {
+      "people": 105,
+      "injuries": 23,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0143",
+    "input": {
+      "people": 27,
+      "injuries": 18,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        27,
+        126,
+        48,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0144",
+    "input": {
+      "people": 145,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        60,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0145",
+    "input": {
+      "people": 164,
+      "injuries": 27,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0146",
+    "input": {
+      "people": 123,
+      "injuries": 29,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0147",
+    "input": {
+      "people": 95,
+      "injuries": 18,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        95,
+        126,
+        48,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0148",
+    "input": {
+      "people": 81,
+      "injuries": 29,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        81,
+        140,
+        36,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0149",
+    "input": {
+      "people": 81,
+      "injuries": 15,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        81,
+        105,
+        12,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0150",
+    "input": {
+      "people": 1,
+      "injuries": 19,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        1,
+        133,
+        24,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0151",
+    "input": {
+      "people": 162,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 94,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        60,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0152",
+    "input": {
+      "people": 25,
+      "injuries": 5,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 39,
+      "severity": "Medium",
+      "quarter_points": [
+        25,
+        35,
+        36,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0153",
+    "input": {
+      "people": 6,
+      "injuries": 30,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        6,
+        140,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0154",
+    "input": {
+      "people": 21,
+      "injuries": 25,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        21,
+        140,
+        36,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0155",
+    "input": {
+      "people": 138,
+      "injuries": 17,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        119,
+        36,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0156",
+    "input": {
+      "people": 91,
+      "injuries": 34,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        91,
+        140,
+        48,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0157",
+    "input": {
+      "people": 122,
+      "injuries": 21,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0158",
+    "input": {
+      "people": 44,
+      "injuries": 24,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        44,
+        140,
+        24,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0159",
+    "input": {
+      "people": 116,
+      "injuries": 3,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        21,
+        36,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0160",
+    "input": {
+      "people": 158,
+      "injuries": 12,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        0,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0161",
+    "input": {
+      "people": 61,
+      "injuries": 20,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 55,
+      "severity": "High",
+      "quarter_points": [
+        61,
+        140,
+        12,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0162",
+    "input": {
+      "people": 5,
+      "injuries": 29,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        5,
+        140,
+        48,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0163",
+    "input": {
+      "people": 154,
+      "injuries": 19,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        12,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0164",
+    "input": {
+      "people": 58,
+      "injuries": 24,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        58,
+        140,
+        0,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0165",
+    "input": {
+      "people": 142,
+      "injuries": 14,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        98,
+        48,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0166",
+    "input": {
+      "people": 170,
+      "injuries": 5,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        0,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0167",
+    "input": {
+      "people": 81,
+      "injuries": 30,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        81,
+        140,
+        12,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0168",
+    "input": {
+      "people": 30,
+      "injuries": 19,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 57,
+      "severity": "High",
+      "quarter_points": [
+        30,
+        133,
+        24,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0169",
+    "input": {
+      "people": 114,
+      "injuries": 30,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0170",
+    "input": {
+      "people": 43,
+      "injuries": 23,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        43,
+        140,
+        60,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0171",
+    "input": {
+      "people": 150,
+      "injuries": 4,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        28,
+        60,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0172",
+    "input": {
+      "people": 88,
+      "injuries": 9,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        88,
+        63,
+        24,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0173",
+    "input": {
+      "people": 19,
+      "injuries": 25,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        19,
+        140,
+        0,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0174",
+    "input": {
+      "people": 33,
+      "injuries": 22,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        33,
+        140,
+        24,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0175",
+    "input": {
+      "people": 122,
+      "injuries": 20,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0176",
+    "input": {
+      "people": 69,
+      "injuries": 21,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        69,
+        140,
+        12,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0177",
+    "input": {
+      "people": 57,
+      "injuries": 16,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        57,
+        112,
+        48,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0178",
+    "input": {
+      "people": 166,
+      "injuries": 35,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0179",
+    "input": {
+      "people": 159,
+      "injuries": 10,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        70,
+        24,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0180",
+    "input": {
+      "people": 151,
+      "injuries": 10,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        70,
+        12,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0181",
+    "input": {
+      "people": 11,
+      "injuries": 16,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        11,
+        112,
+        24,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0182",
+    "input": {
+      "people": 69,
+      "injuries": 14,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 51,
+      "severity": "High",
+      "quarter_points": [
+        69,
+        98,
+        12,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0183",
+    "input": {
+      "people": 94,
+      "injuries": 23,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 88,
+      "severity": "Critical",
+      "quarter_points": [
+        94,
+        140,
+        60,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0184",
+    "input": {
+      "people": 155,
+      "injuries": 31,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0185",
+    "input": {
+      "people": 145,
+      "injuries": 27,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 90,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0186",
+    "input": {
+      "people": 90,
+      "injuries": 29,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        90,
+        140,
+        60,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0187",
+    "input": {
+      "people": 141,
+      "injuries": 34,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 87,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0188",
+    "input": {
+      "people": 118,
+      "injuries": 28,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0189",
+    "input": {
+      "people": 8,
+      "injuries": 3,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 27,
+      "severity": "Medium",
+      "quarter_points": [
+        8,
+        21,
+        48,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0190",
+    "input": {
+      "people": 118,
+      "injuries": 28,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0191",
+    "input": {
+      "people": 35,
+      "injuries": 15,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        35,
+        105,
+        24,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0192",
+    "input": {
+      "people": 145,
+      "injuries": 11,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        12,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0193",
+    "input": {
+      "people": 123,
+      "injuries": 0,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        24,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0194",
+    "input": {
+      "people": 82,
+      "injuries": 7,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 39,
+      "severity": "Medium",
+      "quarter_points": [
+        82,
+        49,
+        0,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0195",
+    "input": {
+      "people": 43,
+      "injuries": 24,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        43,
+        140,
+        24,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0196",
+    "input": {
+      "people": 157,
+      "injuries": 19,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        12,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0197",
+    "input": {
+      "people": 164,
+      "injuries": 33,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0198",
+    "input": {
+      "people": 3,
+      "injuries": 30,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        3,
+        140,
+        60,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0199",
+    "input": {
+      "people": 69,
+      "injuries": 32,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        69,
+        140,
+        12,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0200",
+    "input": {
+      "people": 101,
+      "injuries": 9,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        36,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0201",
+    "input": {
+      "people": 143,
+      "injuries": 27,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0202",
+    "input": {
+      "people": 143,
+      "injuries": 3,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        21,
+        60,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0203",
+    "input": {
+      "people": 91,
+      "injuries": 11,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        91,
+        77,
+        48,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0204",
+    "input": {
+      "people": 138,
+      "injuries": 28,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 91,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0205",
+    "input": {
+      "people": 75,
+      "injuries": 1,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        75,
+        7,
+        0,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0206",
+    "input": {
+      "people": 102,
+      "injuries": 15,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        105,
+        60,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0207",
+    "input": {
+      "people": 50,
+      "injuries": 29,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        50,
+        140,
+        36,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0208",
+    "input": {
+      "people": 57,
+      "injuries": 32,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        57,
+        140,
+        48,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0209",
+    "input": {
+      "people": 108,
+      "injuries": 35,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0210",
+    "input": {
+      "people": 131,
+      "injuries": 11,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        77,
+        0,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0211",
+    "input": {
+      "people": 15,
+      "injuries": 17,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        15,
+        119,
+        36,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0212",
+    "input": {
+      "people": 45,
+      "injuries": 0,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 37,
+      "severity": "Medium",
+      "quarter_points": [
+        45,
+        0,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0213",
+    "input": {
+      "people": 130,
+      "injuries": 9,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        24,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0214",
+    "input": {
+      "people": 96,
+      "injuries": 28,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        96,
+        140,
+        12,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0215",
+    "input": {
+      "people": 31,
+      "injuries": 8,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 47,
+      "severity": "Medium",
+      "quarter_points": [
+        31,
+        56,
+        60,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0216",
+    "input": {
+      "people": 15,
+      "injuries": 8,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        15,
+        56,
+        12,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0217",
+    "input": {
+      "people": 107,
+      "injuries": 25,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0218",
+    "input": {
+      "people": 23,
+      "injuries": 15,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        23,
+        105,
+        60,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0219",
+    "input": {
+      "people": 114,
+      "injuries": 11,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        60,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0220",
+    "input": {
+      "people": 135,
+      "injuries": 26,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0221",
+    "input": {
+      "people": 124,
+      "injuries": 35,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 98,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0222",
+    "input": {
+      "people": 80,
+      "injuries": 19,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        80,
+        133,
+        12,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0223",
+    "input": {
+      "people": 17,
+      "injuries": 13,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 45,
+      "severity": "Medium",
+      "quarter_points": [
+        17,
+        91,
+        48,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0224",
+    "input": {
+      "people": 157,
+      "injuries": 0,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        36,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0225",
+    "input": {
+      "people": 111,
+      "injuries": 8,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        56,
+        60,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0226",
+    "input": {
+      "people": 0,
+      "injuries": 2,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 22,
+      "severity": "Low",
+      "quarter_points": [
+        0,
+        14,
+        24,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0227",
+    "input": {
+      "people": 136,
+      "injuries": 2,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        14,
+        60,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0228",
+    "input": {
+      "people": 112,
+      "injuries": 4,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 47,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        28,
+        0,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0229",
+    "input": {
+      "people": 159,
+      "injuries": 30,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 92,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0230",
+    "input": {
+      "people": 3,
+      "injuries": 13,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 38,
+      "severity": "Medium",
+      "quarter_points": [
+        3,
+        91,
+        12,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0231",
+    "input": {
+      "people": 24,
+      "injuries": 15,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        24,
+        105,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0232",
+    "input": {
+      "people": 7,
+      "injuries": 23,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 49,
+      "severity": "Medium",
+      "quarter_points": [
+        7,
+        140,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0233",
+    "input": {
+      "people": 65,
+      "injuries": 11,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        65,
+        77,
+        12,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0234",
+    "input": {
+      "people": 64,
+      "injuries": 19,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        64,
+        133,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0235",
+    "input": {
+      "people": 165,
+      "injuries": 23,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0236",
+    "input": {
+      "people": 96,
+      "injuries": 20,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 76,
+      "severity": "Critical",
+      "quarter_points": [
+        96,
+        140,
+        48,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0237",
+    "input": {
+      "people": 124,
+      "injuries": 19,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        0,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0238",
+    "input": {
+      "people": 163,
+      "injuries": 6,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        42,
+        12,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0239",
+    "input": {
+      "people": 9,
+      "injuries": 12,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 49,
+      "severity": "Medium",
+      "quarter_points": [
+        9,
+        84,
+        12,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0240",
+    "input": {
+      "people": 89,
+      "injuries": 16,
+      "location_risk": 3,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 76,
+      "severity": "Critical",
+      "quarter_points": [
+        89,
+        112,
+        36,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0241",
+    "input": {
+      "people": 32,
+      "injuries": 29,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 57,
+      "severity": "High",
+      "quarter_points": [
+        32,
+        140,
+        0,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0242",
+    "input": {
+      "people": 114,
+      "injuries": 34,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0243",
+    "input": {
+      "people": 147,
+      "injuries": 32,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0244",
+    "input": {
+      "people": 92,
+      "injuries": 4,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        92,
+        28,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0245",
+    "input": {
+      "people": 168,
+      "injuries": 26,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0246",
+    "input": {
+      "people": 28,
+      "injuries": 3,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 23,
+      "severity": "Low",
+      "quarter_points": [
+        28,
+        21,
+        0,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0247",
+    "input": {
+      "people": 15,
+      "injuries": 24,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        15,
+        140,
+        36,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0248",
+    "input": {
+      "people": 82,
+      "injuries": 18,
+      "location_risk": 3,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        82,
+        126,
+        36,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0249",
+    "input": {
+      "people": 160,
+      "injuries": 1,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 39,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        7,
+        12,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0250",
+    "input": {
+      "people": 41,
+      "injuries": 26,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 51,
+      "severity": "High",
+      "quarter_points": [
+        41,
+        140,
+        24,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0251",
+    "input": {
+      "people": 142,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 29,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        0,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0252",
+    "input": {
+      "people": 145,
+      "injuries": 23,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0253",
+    "input": {
+      "people": 151,
+      "injuries": 12,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        12,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0254",
+    "input": {
+      "people": 176,
+      "injuries": 30,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0255",
+    "input": {
+      "people": 116,
+      "injuries": 17,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        119,
+        36,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0256",
+    "input": {
+      "people": 73,
+      "injuries": 30,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        73,
+        140,
+        0,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0257",
+    "input": {
+      "people": 52,
+      "injuries": 6,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 30,
+      "severity": "Medium",
+      "quarter_points": [
+        52,
+        42,
+        0,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0258",
+    "input": {
+      "people": 85,
+      "injuries": 17,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        85,
+        119,
+        36,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0259",
+    "input": {
+      "people": 47,
+      "injuries": 17,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        47,
+        119,
+        12,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0260",
+    "input": {
+      "people": 57,
+      "injuries": 16,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        57,
+        112,
+        24,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0261",
+    "input": {
+      "people": 138,
+      "injuries": 31,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0262",
+    "input": {
+      "people": 178,
+      "injuries": 29,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0263",
+    "input": {
+      "people": 52,
+      "injuries": 32,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        52,
+        140,
+        60,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0264",
+    "input": {
+      "people": 48,
+      "injuries": 26,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        48,
+        140,
+        12,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0265",
+    "input": {
+      "people": 148,
+      "injuries": 31,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 88,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0266",
+    "input": {
+      "people": 42,
+      "injuries": 23,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        42,
+        140,
+        0,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0267",
+    "input": {
+      "people": 141,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        60,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0268",
+    "input": {
+      "people": 1,
+      "injuries": 32,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 41,
+      "severity": "Medium",
+      "quarter_points": [
+        1,
+        140,
+        0,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0269",
+    "input": {
+      "people": 18,
+      "injuries": 15,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 49,
+      "severity": "Medium",
+      "quarter_points": [
+        18,
+        105,
+        36,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0270",
+    "input": {
+      "people": 34,
+      "injuries": 7,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        34,
+        49,
+        0,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0271",
+    "input": {
+      "people": 59,
+      "injuries": 11,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        59,
+        77,
+        12,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0272",
+    "input": {
+      "people": 134,
+      "injuries": 4,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        28,
+        60,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0273",
+    "input": {
+      "people": 104,
+      "injuries": 10,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        70,
+        24,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0274",
+    "input": {
+      "people": 19,
+      "injuries": 26,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        19,
+        140,
+        36,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0275",
+    "input": {
+      "people": 113,
+      "injuries": 22,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0276",
+    "input": {
+      "people": 38,
+      "injuries": 34,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        38,
+        140,
+        48,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0277",
+    "input": {
+      "people": 107,
+      "injuries": 19,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        60,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0278",
+    "input": {
+      "people": 111,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        98,
+        24,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0279",
+    "input": {
+      "people": 139,
+      "injuries": 10,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        70,
+        24,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0280",
+    "input": {
+      "people": 3,
+      "injuries": 5,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 12,
+      "severity": "Low",
+      "quarter_points": [
+        3,
+        35,
+        0,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0281",
+    "input": {
+      "people": 109,
+      "injuries": 1,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        7,
+        48,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0282",
+    "input": {
+      "people": 44,
+      "injuries": 18,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        44,
+        126,
+        0,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0283",
+    "input": {
+      "people": 102,
+      "injuries": 18,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        126,
+        36,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0284",
+    "input": {
+      "people": 83,
+      "injuries": 22,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        83,
+        140,
+        24,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0285",
+    "input": {
+      "people": 150,
+      "injuries": 8,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        56,
+        12,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0286",
+    "input": {
+      "people": 130,
+      "injuries": 26,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0287",
+    "input": {
+      "people": 6,
+      "injuries": 31,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        6,
+        140,
+        12,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0288",
+    "input": {
+      "people": 91,
+      "injuries": 23,
+      "location_risk": 3,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        91,
+        140,
+        36,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0289",
+    "input": {
+      "people": 5,
+      "injuries": 20,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 36,
+      "severity": "Medium",
+      "quarter_points": [
+        5,
+        140,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0290",
+    "input": {
+      "people": 105,
+      "injuries": 12,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        36,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0291",
+    "input": {
+      "people": 117,
+      "injuries": 33,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 100,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0292",
+    "input": {
+      "people": 129,
+      "injuries": 34,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 94,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0293",
+    "input": {
+      "people": 100,
+      "injuries": 29,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0294",
+    "input": {
+      "people": 123,
+      "injuries": 35,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0295",
+    "input": {
+      "people": 79,
+      "injuries": 23,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        79,
+        140,
+        12,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0296",
+    "input": {
+      "people": 58,
+      "injuries": 27,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        58,
+        140,
+        12,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0297",
+    "input": {
+      "people": 33,
+      "injuries": 8,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        33,
+        56,
+        60,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0298",
+    "input": {
+      "people": 62,
+      "injuries": 34,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 76,
+      "severity": "Critical",
+      "quarter_points": [
+        62,
+        140,
+        48,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0299",
+    "input": {
+      "people": 141,
+      "injuries": 23,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 76,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0300",
+    "input": {
+      "people": 84,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        84,
+        98,
+        24,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0301",
+    "input": {
+      "people": 30,
+      "injuries": 26,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        30,
+        140,
+        24,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0302",
+    "input": {
+      "people": 66,
+      "injuries": 1,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 24,
+      "severity": "Low",
+      "quarter_points": [
+        66,
+        7,
+        12,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0303",
+    "input": {
+      "people": 63,
+      "injuries": 21,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        63,
+        140,
+        0,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0304",
+    "input": {
+      "people": 164,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        0,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0305",
+    "input": {
+      "people": 31,
+      "injuries": 35,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        31,
+        140,
+        48,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0306",
+    "input": {
+      "people": 25,
+      "injuries": 29,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        25,
+        140,
+        36,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0307",
+    "input": {
+      "people": 74,
+      "injuries": 33,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        74,
+        140,
+        60,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0308",
+    "input": {
+      "people": 17,
+      "injuries": 29,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        17,
+        140,
+        0,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0309",
+    "input": {
+      "people": 77,
+      "injuries": 7,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        77,
+        49,
+        12,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0310",
+    "input": {
+      "people": 5,
+      "injuries": 24,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        5,
+        140,
+        60,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0311",
+    "input": {
+      "people": 176,
+      "injuries": 19,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        133,
+        24,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0312",
+    "input": {
+      "people": 173,
+      "injuries": 1,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        7,
+        36,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0313",
+    "input": {
+      "people": 160,
+      "injuries": 6,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        42,
+        12,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0314",
+    "input": {
+      "people": 94,
+      "injuries": 25,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        94,
+        140,
+        12,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0315",
+    "input": {
+      "people": 4,
+      "injuries": 27,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        4,
+        140,
+        36,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0316",
+    "input": {
+      "people": 24,
+      "injuries": 26,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        24,
+        140,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0317",
+    "input": {
+      "people": 95,
+      "injuries": 32,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 94,
+      "severity": "Critical",
+      "quarter_points": [
+        95,
+        140,
+        60,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0318",
+    "input": {
+      "people": 101,
+      "injuries": 34,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0319",
+    "input": {
+      "people": 128,
+      "injuries": 5,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        35,
+        36,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0320",
+    "input": {
+      "people": 50,
+      "injuries": 2,
+      "location_risk": 3,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        50,
+        14,
+        36,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0321",
+    "input": {
+      "people": 173,
+      "injuries": 32,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0322",
+    "input": {
+      "people": 84,
+      "injuries": 4,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        84,
+        28,
+        60,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0323",
+    "input": {
+      "people": 91,
+      "injuries": 24,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        91,
+        140,
+        0,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0324",
+    "input": {
+      "people": 146,
+      "injuries": 23,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 96,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0325",
+    "input": {
+      "people": 72,
+      "injuries": 29,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        72,
+        140,
+        48,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0326",
+    "input": {
+      "people": 123,
+      "injuries": 12,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        12,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0327",
+    "input": {
+      "people": 77,
+      "injuries": 11,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        77,
+        77,
+        36,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0328",
+    "input": {
+      "people": 29,
+      "injuries": 15,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        29,
+        105,
+        0,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0329",
+    "input": {
+      "people": 51,
+      "injuries": 12,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 37,
+      "severity": "Medium",
+      "quarter_points": [
+        51,
+        84,
+        12,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0330",
+    "input": {
+      "people": 120,
+      "injuries": 27,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0331",
+    "input": {
+      "people": 86,
+      "injuries": 18,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 73,
+      "severity": "High",
+      "quarter_points": [
+        86,
+        126,
+        48,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0332",
+    "input": {
+      "people": 95,
+      "injuries": 7,
+      "location_risk": 0,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 43,
+      "severity": "Medium",
+      "quarter_points": [
+        95,
+        49,
+        0,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0333",
+    "input": {
+      "people": 37,
+      "injuries": 15,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        37,
+        105,
+        60,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0334",
+    "input": {
+      "people": 65,
+      "injuries": 25,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        65,
+        140,
+        60,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0335",
+    "input": {
+      "people": 115,
+      "injuries": 21,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0336",
+    "input": {
+      "people": 101,
+      "injuries": 20,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 89,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0337",
+    "input": {
+      "people": 29,
+      "injuries": 6,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 37,
+      "severity": "Medium",
+      "quarter_points": [
+        29,
+        42,
+        12,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0338",
+    "input": {
+      "people": 21,
+      "injuries": 10,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 29,
+      "severity": "Medium",
+      "quarter_points": [
+        21,
+        70,
+        24,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0339",
+    "input": {
+      "people": 134,
+      "injuries": 32,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0340",
+    "input": {
+      "people": 21,
+      "injuries": 26,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        21,
+        140,
+        60,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0341",
+    "input": {
+      "people": 30,
+      "injuries": 6,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 34,
+      "severity": "Medium",
+      "quarter_points": [
+        30,
+        42,
+        24,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0342",
+    "input": {
+      "people": 94,
+      "injuries": 1,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 37,
+      "severity": "Medium",
+      "quarter_points": [
+        94,
+        7,
+        24,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0343",
+    "input": {
+      "people": 136,
+      "injuries": 5,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        35,
+        0,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0344",
+    "input": {
+      "people": 0,
+      "injuries": 30,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 35,
+      "severity": "Medium",
+      "quarter_points": [
+        0,
+        140,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0345",
+    "input": {
+      "people": 146,
+      "injuries": 20,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0346",
+    "input": {
+      "people": 107,
+      "injuries": 29,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0347",
+    "input": {
+      "people": 34,
+      "injuries": 28,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        34,
+        140,
+        60,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0348",
+    "input": {
+      "people": 172,
+      "injuries": 34,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0349",
+    "input": {
+      "people": 151,
+      "injuries": 19,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        133,
+        60,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0350",
+    "input": {
+      "people": 124,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 90,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        60,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0351",
+    "input": {
+      "people": 132,
+      "injuries": 8,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        56,
+        24,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0352",
+    "input": {
+      "people": 59,
+      "injuries": 18,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 73,
+      "severity": "High",
+      "quarter_points": [
+        59,
+        126,
+        36,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0353",
+    "input": {
+      "people": 31,
+      "injuries": 32,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        31,
+        140,
+        24,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0354",
+    "input": {
+      "people": 12,
+      "injuries": 24,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        12,
+        140,
+        0,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0355",
+    "input": {
+      "people": 58,
+      "injuries": 10,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 51,
+      "severity": "High",
+      "quarter_points": [
+        58,
+        70,
+        36,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0356",
+    "input": {
+      "people": 164,
+      "injuries": 33,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0357",
+    "input": {
+      "people": 147,
+      "injuries": 15,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        105,
+        12,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0358",
+    "input": {
+      "people": 9,
+      "injuries": 27,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        9,
+        140,
+        36,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0359",
+    "input": {
+      "people": 109,
+      "injuries": 26,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0360",
+    "input": {
+      "people": 100,
+      "injuries": 29,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0361",
+    "input": {
+      "people": 83,
+      "injuries": 15,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        83,
+        105,
+        36,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0362",
+    "input": {
+      "people": 59,
+      "injuries": 23,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        59,
+        140,
+        12,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0363",
+    "input": {
+      "people": 108,
+      "injuries": 9,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 53,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        12,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0364",
+    "input": {
+      "people": 147,
+      "injuries": 12,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        12,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0365",
+    "input": {
+      "people": 115,
+      "injuries": 18,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 88,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        36,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0366",
+    "input": {
+      "people": 52,
+      "injuries": 15,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        52,
+        105,
+        12,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0367",
+    "input": {
+      "people": 158,
+      "injuries": 22,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0368",
+    "input": {
+      "people": 62,
+      "injuries": 33,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        62,
+        140,
+        24,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0369",
+    "input": {
+      "people": 79,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 73,
+      "severity": "High",
+      "quarter_points": [
+        79,
+        98,
+        24,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0370",
+    "input": {
+      "people": 113,
+      "injuries": 11,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 49,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        77,
+        12,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0371",
+    "input": {
+      "people": 115,
+      "injuries": 34,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0372",
+    "input": {
+      "people": 28,
+      "injuries": 33,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 53,
+      "severity": "High",
+      "quarter_points": [
+        28,
+        140,
+        12,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0373",
+    "input": {
+      "people": 71,
+      "injuries": 13,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        71,
+        91,
+        0,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0374",
+    "input": {
+      "people": 27,
+      "injuries": 15,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 42,
+      "severity": "Medium",
+      "quarter_points": [
+        27,
+        105,
+        36,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0375",
+    "input": {
+      "people": 155,
+      "injuries": 30,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0376",
+    "input": {
+      "people": 151,
+      "injuries": 16,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        112,
+        24,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0377",
+    "input": {
+      "people": 53,
+      "injuries": 1,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 37,
+      "severity": "Medium",
+      "quarter_points": [
+        53,
+        7,
+        60,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0378",
+    "input": {
+      "people": 79,
+      "injuries": 6,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        79,
+        42,
+        48,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0379",
+    "input": {
+      "people": 163,
+      "injuries": 10,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        70,
+        36,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0380",
+    "input": {
+      "people": 53,
+      "injuries": 5,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 45,
+      "severity": "Medium",
+      "quarter_points": [
+        53,
+        35,
+        60,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0381",
+    "input": {
+      "people": 80,
+      "injuries": 25,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        80,
+        140,
+        48,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0382",
+    "input": {
+      "people": 178,
+      "injuries": 25,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 81,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0383",
+    "input": {
+      "people": 32,
+      "injuries": 22,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 49,
+      "severity": "Medium",
+      "quarter_points": [
+        32,
+        140,
+        24,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0384",
+    "input": {
+      "people": 154,
+      "injuries": 10,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        70,
+        36,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0385",
+    "input": {
+      "people": 20,
+      "injuries": 31,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 43,
+      "severity": "Medium",
+      "quarter_points": [
+        20,
+        140,
+        12,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0386",
+    "input": {
+      "people": 180,
+      "injuries": 26,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0387",
+    "input": {
+      "people": 160,
+      "injuries": 11,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        36,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0388",
+    "input": {
+      "people": 10,
+      "injuries": 16,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        10,
+        112,
+        36,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0389",
+    "input": {
+      "people": 76,
+      "injuries": 34,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        76,
+        140,
+        12,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0390",
+    "input": {
+      "people": 83,
+      "injuries": 30,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        83,
+        140,
+        48,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0391",
+    "input": {
+      "people": 28,
+      "injuries": 28,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 79,
+      "severity": "Critical",
+      "quarter_points": [
+        28,
+        140,
+        48,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0392",
+    "input": {
+      "people": 143,
+      "injuries": 4,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        28,
+        48,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0393",
+    "input": {
+      "people": 169,
+      "injuries": 13,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        91,
+        36,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0394",
+    "input": {
+      "people": 48,
+      "injuries": 20,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        48,
+        140,
+        12,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0395",
+    "input": {
+      "people": 64,
+      "injuries": 28,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        64,
+        140,
+        12,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0396",
+    "input": {
+      "people": 140,
+      "injuries": 0,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 46,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        12,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0397",
+    "input": {
+      "people": 159,
+      "injuries": 9,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        63,
+        36,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0398",
+    "input": {
+      "people": 37,
+      "injuries": 24,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 1
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        37,
+        140,
+        36,
+        40,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0399",
+    "input": {
+      "people": 141,
+      "injuries": 20,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0400",
+    "input": {
+      "people": 167,
+      "injuries": 11,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 2
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        48,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0401",
+    "input": {
+      "people": 81,
+      "injuries": 13,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 57,
+      "severity": "High",
+      "quarter_points": [
+        81,
+        91,
+        12,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0402",
+    "input": {
+      "people": 35,
+      "injuries": 19,
+      "location_risk": 4,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        35,
+        133,
+        48,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0403",
+    "input": {
+      "people": 149,
+      "injuries": 29,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 2
+    },
+    "expected": {
+      "score": 89,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        32,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0404",
+    "input": {
+      "people": 176,
+      "injuries": 33,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 82,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0405",
+    "input": {
+      "people": 156,
+      "injuries": 12,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        0,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0406",
+    "input": {
+      "people": 33,
+      "injuries": 5,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 37,
+      "severity": "Medium",
+      "quarter_points": [
+        33,
+        35,
+        0,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0407",
+    "input": {
+      "people": 81,
+      "injuries": 23,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 1
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        81,
+        140,
+        24,
+        32,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0408",
+    "input": {
+      "people": 96,
+      "injuries": 26,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 5
+    },
+    "expected": {
+      "score": 89,
+      "severity": "Critical",
+      "quarter_points": [
+        96,
+        140,
+        60,
+        0,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0409",
+    "input": {
+      "people": 130,
+      "injuries": 20,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0410",
+    "input": {
+      "people": 45,
+      "injuries": 35,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        45,
+        140,
+        48,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0411",
+    "input": {
+      "people": 144,
+      "injuries": 23,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 91,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0412",
+    "input": {
+      "people": 24,
+      "injuries": 8,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        24,
+        56,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0413",
+    "input": {
+      "people": 139,
+      "injuries": 11,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 53,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        0,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0414",
+    "input": {
+      "people": 0,
+      "injuries": 21,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 53,
+      "severity": "High",
+      "quarter_points": [
+        0,
+        140,
+        12,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0415",
+    "input": {
+      "people": 180,
+      "injuries": 35,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 78,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        36,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0416",
+    "input": {
+      "people": 3,
+      "injuries": 25,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        3,
+        140,
+        48,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0417",
+    "input": {
+      "people": 29,
+      "injuries": 30,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        29,
+        140,
+        24,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0418",
+    "input": {
+      "people": 155,
+      "injuries": 12,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        84,
+        48,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0419",
+    "input": {
+      "people": 111,
+      "injuries": 2,
+      "location_risk": 5,
+      "weather": 5,
+      "damage": 2
+    },
+    "expected": {
+      "score": 60,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        14,
+        60,
+        40,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0420",
+    "input": {
+      "people": 100,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        98,
+        24,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0421",
+    "input": {
+      "people": 14,
+      "injuries": 34,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        14,
+        140,
+        0,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0422",
+    "input": {
+      "people": 166,
+      "injuries": 11,
+      "location_risk": 0,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        0,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0423",
+    "input": {
+      "people": 110,
+      "injuries": 26,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 98,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0424",
+    "input": {
+      "people": 139,
+      "injuries": 35,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 81,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0425",
+    "input": {
+      "people": 135,
+      "injuries": 18,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        126,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0426",
+    "input": {
+      "people": 80,
+      "injuries": 28,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        80,
+        140,
+        0,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0427",
+    "input": {
+      "people": 58,
+      "injuries": 15,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 2
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        58,
+        105,
+        12,
+        8,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0428",
+    "input": {
+      "people": 70,
+      "injuries": 13,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        70,
+        91,
+        0,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0429",
+    "input": {
+      "people": 109,
+      "injuries": 24,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0430",
+    "input": {
+      "people": 120,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        98,
+        24,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0431",
+    "input": {
+      "people": 11,
+      "injuries": 33,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 56,
+      "severity": "High",
+      "quarter_points": [
+        11,
+        140,
+        36,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0432",
+    "input": {
+      "people": 146,
+      "injuries": 2,
+      "location_risk": 1,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        14,
+        12,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0433",
+    "input": {
+      "people": 64,
+      "injuries": 28,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        64,
+        140,
+        12,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0434",
+    "input": {
+      "people": 53,
+      "injuries": 23,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        53,
+        140,
+        24,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0435",
+    "input": {
+      "people": 29,
+      "injuries": 10,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 50,
+      "severity": "Medium",
+      "quarter_points": [
+        29,
+        70,
+        36,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0436",
+    "input": {
+      "people": 37,
+      "injuries": 20,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 71,
+      "severity": "High",
+      "quarter_points": [
+        37,
+        140,
+        36,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0437",
+    "input": {
+      "people": 128,
+      "injuries": 27,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        24,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0438",
+    "input": {
+      "people": 25,
+      "injuries": 3,
+      "location_risk": 4,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        25,
+        21,
+        48,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0439",
+    "input": {
+      "people": 125,
+      "injuries": 19,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 5
+    },
+    "expected": {
+      "score": 86,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        133,
+        12,
+        40,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0440",
+    "input": {
+      "people": 152,
+      "injuries": 32,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0441",
+    "input": {
+      "people": 48,
+      "injuries": 26,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 59,
+      "severity": "High",
+      "quarter_points": [
+        48,
+        140,
+        0,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0442",
+    "input": {
+      "people": 58,
+      "injuries": 34,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 4
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        58,
+        140,
+        0,
+        40,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0443",
+    "input": {
+      "people": 104,
+      "injuries": 18,
+      "location_risk": 5,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 84,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        126,
+        60,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0444",
+    "input": {
+      "people": 100,
+      "injuries": 23,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0445",
+    "input": {
+      "people": 145,
+      "injuries": 4,
+      "location_risk": 1,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 45,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        28,
+        12,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0446",
+    "input": {
+      "people": 53,
+      "injuries": 2,
+      "location_risk": 2,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 27,
+      "severity": "Medium",
+      "quarter_points": [
+        53,
+        14,
+        24,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0447",
+    "input": {
+      "people": 65,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 5
+    },
+    "expected": {
+      "score": 68,
+      "severity": "High",
+      "quarter_points": [
+        65,
+        98,
+        24,
+        24,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0448",
+    "input": {
+      "people": 93,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 26,
+      "severity": "Medium",
+      "quarter_points": [
+        93,
+        0,
+        0,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0449",
+    "input": {
+      "people": 8,
+      "injuries": 14,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 40,
+      "severity": "Medium",
+      "quarter_points": [
+        8,
+        98,
+        24,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0450",
+    "input": {
+      "people": 178,
+      "injuries": 11,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 0
+    },
+    "expected": {
+      "score": 57,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        77,
+        36,
+        16,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0451",
+    "input": {
+      "people": 162,
+      "injuries": 4,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 52,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        28,
+        60,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0452",
+    "input": {
+      "people": 111,
+      "injuries": 20,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0453",
+    "input": {
+      "people": 170,
+      "injuries": 12,
+      "location_risk": 3,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        84,
+        36,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0454",
+    "input": {
+      "people": 47,
+      "injuries": 27,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 55,
+      "severity": "High",
+      "quarter_points": [
+        47,
+        140,
+        12,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0455",
+    "input": {
+      "people": 4,
+      "injuries": 25,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 1
+    },
+    "expected": {
+      "score": 57,
+      "severity": "High",
+      "quarter_points": [
+        4,
+        140,
+        48,
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0456",
+    "input": {
+      "people": 60,
+      "injuries": 1,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 26,
+      "severity": "Medium",
+      "quarter_points": [
+        60,
+        7,
+        12,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0457",
+    "input": {
+      "people": 142,
+      "injuries": 20,
+      "location_risk": 1,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 77,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        12,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0458",
+    "input": {
+      "people": 100,
+      "injuries": 19,
+      "location_risk": 1,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        12,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0459",
+    "input": {
+      "people": 88,
+      "injuries": 4,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 62,
+      "severity": "High",
+      "quarter_points": [
+        88,
+        28,
+        60,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0460",
+    "input": {
+      "people": 28,
+      "injuries": 27,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 53,
+      "severity": "High",
+      "quarter_points": [
+        28,
+        140,
+        24,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0461",
+    "input": {
+      "people": 65,
+      "injuries": 33,
+      "location_risk": 2,
+      "weather": 3,
+      "damage": 0
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        65,
+        140,
+        24,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0462",
+    "input": {
+      "people": 55,
+      "injuries": 14,
+      "location_risk": 3,
+      "weather": 1,
+      "damage": 3
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        55,
+        98,
+        36,
+        8,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0463",
+    "input": {
+      "people": 1,
+      "injuries": 29,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 3
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        1,
+        140,
+        36,
+        40,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0464",
+    "input": {
+      "people": 80,
+      "injuries": 21,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 80,
+      "severity": "Critical",
+      "quarter_points": [
+        80,
+        140,
+        48,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0465",
+    "input": {
+      "people": 51,
+      "injuries": 28,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 4
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        51,
+        140,
+        24,
+        32,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0466",
+    "input": {
+      "people": 44,
+      "injuries": 27,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 75,
+      "severity": "High",
+      "quarter_points": [
+        44,
+        140,
+        60,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0467",
+    "input": {
+      "people": 17,
+      "injuries": 32,
+      "location_risk": 3,
+      "weather": 2,
+      "damage": 1
+    },
+    "expected": {
+      "score": 55,
+      "severity": "High",
+      "quarter_points": [
+        17,
+        140,
+        36,
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0468",
+    "input": {
+      "people": 153,
+      "injuries": 28,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0469",
+    "input": {
+      "people": 137,
+      "injuries": 3,
+      "location_risk": 0,
+      "weather": 1,
+      "damage": 5
+    },
+    "expected": {
+      "score": 47,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        21,
+        0,
+        8,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0470",
+    "input": {
+      "people": 124,
+      "injuries": 33,
+      "location_risk": 4,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 87,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        48,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0471",
+    "input": {
+      "people": 59,
+      "injuries": 32,
+      "location_risk": 5,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 83,
+      "severity": "Critical",
+      "quarter_points": [
+        59,
+        140,
+        60,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0472",
+    "input": {
+      "people": 70,
+      "injuries": 8,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 32,
+      "severity": "Medium",
+      "quarter_points": [
+        70,
+        56,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0473",
+    "input": {
+      "people": 52,
+      "injuries": 27,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        52,
+        140,
+        0,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0474",
+    "input": {
+      "people": 156,
+      "injuries": 17,
+      "location_risk": 2,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        119,
+        24,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0475",
+    "input": {
+      "people": 28,
+      "injuries": 17,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 61,
+      "severity": "High",
+      "quarter_points": [
+        28,
+        119,
+        60,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0476",
+    "input": {
+      "people": 48,
+      "injuries": 16,
+      "location_risk": 5,
+      "weather": 0,
+      "damage": 1
+    },
+    "expected": {
+      "score": 58,
+      "severity": "High",
+      "quarter_points": [
+        48,
+        112,
+        60,
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0477",
+    "input": {
+      "people": 59,
+      "injuries": 22,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 65,
+      "severity": "High",
+      "quarter_points": [
+        59,
+        140,
+        12,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0478",
+    "input": {
+      "people": 21,
+      "injuries": 7,
+      "location_risk": 4,
+      "weather": 2,
+      "damage": 5
+    },
+    "expected": {
+      "score": 48,
+      "severity": "Medium",
+      "quarter_points": [
+        21,
+        49,
+        48,
+        16,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0479",
+    "input": {
+      "people": 110,
+      "injuries": 22,
+      "location_risk": 5,
+      "weather": 1,
+      "damage": 4
+    },
+    "expected": {
+      "score": 89,
+      "severity": "Critical",
+      "quarter_points": [
+        100,
+        140,
+        60,
+        8,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0480",
+    "input": {
+      "people": 42,
+      "injuries": 35,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 3
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        42,
+        140,
+        48,
+        0,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0481",
+    "input": {
+      "people": 147,
+      "injuries": 19,
+      "location_risk": 1,
+      "weather": 0,
+      "damage": 4
+    },
+    "expected": {
+      "score": 73,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        12,
+        0,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0482",
+    "input": {
+      "people": 103,
+      "injuries": 1,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 0
+    },
+    "expected": {
+      "score": 35,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        7,
+        24,
+        8,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0483",
+    "input": {
+      "people": 82,
+      "injuries": 0,
+      "location_risk": 0,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 30,
+      "severity": "Medium",
+      "quarter_points": [
+        82,
+        0,
+        0,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0484",
+    "input": {
+      "people": 97,
+      "injuries": 30,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 85,
+      "severity": "Critical",
+      "quarter_points": [
+        97,
+        140,
+        36,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0485",
+    "input": {
+      "people": 5,
+      "injuries": 34,
+      "location_risk": 5,
+      "weather": 4,
+      "damage": 5
+    },
+    "expected": {
+      "score": 74,
+      "severity": "High",
+      "quarter_points": [
+        5,
+        140,
+        60,
+        32,
+        60
+      ]
+    }
+  },
+  {
+    "id": "SEV-0486",
+    "input": {
+      "people": 96,
+      "injuries": 0,
+      "location_risk": 4,
+      "weather": 0,
+      "damage": 0
+    },
+    "expected": {
+      "score": 36,
+      "severity": "Medium",
+      "quarter_points": [
+        96,
+        0,
+        48,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0487",
+    "input": {
+      "people": 29,
+      "injuries": 25,
+      "location_risk": 4,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 64,
+      "severity": "High",
+      "quarter_points": [
+        29,
+        140,
+        48,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0488",
+    "input": {
+      "people": 62,
+      "injuries": 20,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 3
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        62,
+        140,
+        12,
+        16,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0489",
+    "input": {
+      "people": 116,
+      "injuries": 35,
+      "location_risk": 0,
+      "weather": 0,
+      "damage": 2
+    },
+    "expected": {
+      "score": 66,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        0,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0490",
+    "input": {
+      "people": 132,
+      "injuries": 16,
+      "location_risk": 3,
+      "weather": 4,
+      "damage": 0
+    },
+    "expected": {
+      "score": 70,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        112,
+        36,
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0491",
+    "input": {
+      "people": 4,
+      "injuries": 31,
+      "location_risk": 3,
+      "weather": 3,
+      "damage": 4
+    },
+    "expected": {
+      "score": 63,
+      "severity": "High",
+      "quarter_points": [
+        4,
+        140,
+        36,
+        24,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0492",
+    "input": {
+      "people": 15,
+      "injuries": 27,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 3
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        15,
+        140,
+        0,
+        24,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0493",
+    "input": {
+      "people": 51,
+      "injuries": 28,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 67,
+      "severity": "High",
+      "quarter_points": [
+        51,
+        140,
+        36,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0494",
+    "input": {
+      "people": 151,
+      "injuries": 0,
+      "location_risk": 3,
+      "weather": 5,
+      "damage": 0
+    },
+    "expected": {
+      "score": 44,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        0,
+        36,
+        40,
+        0
+      ]
+    }
+  },
+  {
+    "id": "SEV-0495",
+    "input": {
+      "people": 136,
+      "injuries": 1,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 46,
+      "severity": "Medium",
+      "quarter_points": [
+        100,
+        7,
+        12,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0496",
+    "input": {
+      "people": 57,
+      "injuries": 27,
+      "location_risk": 2,
+      "weather": 4,
+      "damage": 3
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        57,
+        140,
+        24,
+        32,
+        36
+      ]
+    }
+  },
+  {
+    "id": "SEV-0497",
+    "input": {
+      "people": 147,
+      "injuries": 19,
+      "location_risk": 2,
+      "weather": 1,
+      "damage": 1
+    },
+    "expected": {
+      "score": 69,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        133,
+        24,
+        8,
+        12
+      ]
+    }
+  },
+  {
+    "id": "SEV-0498",
+    "input": {
+      "people": 98,
+      "injuries": 6,
+      "location_risk": 1,
+      "weather": 2,
+      "damage": 4
+    },
+    "expected": {
+      "score": 54,
+      "severity": "High",
+      "quarter_points": [
+        98,
+        42,
+        12,
+        16,
+        48
+      ]
+    }
+  },
+  {
+    "id": "SEV-0499",
+    "input": {
+      "people": 11,
+      "injuries": 6,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 25,
+      "severity": "Low",
+      "quarter_points": [
+        11,
+        42,
+        0,
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "id": "SEV-0500",
+    "input": {
+      "people": 133,
+      "injuries": 26,
+      "location_risk": 0,
+      "weather": 3,
+      "damage": 2
+    },
+    "expected": {
+      "score": 72,
+      "severity": "High",
+      "quarter_points": [
+        100,
+        140,
+        0,
+        24,
+        24
+      ]
+    }
+  }
+]

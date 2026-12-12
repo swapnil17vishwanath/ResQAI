@@ -1,0 +1,18 @@
+groups:
+  - name: resqai
+    rules:
+      - alert: ResQAIApiUnavailable
+        expr: up{job="resqai"} == 0
+        for: 2m
+        annotations:
+          summary: ResQAI metrics endpoint is unavailable
+      - alert: ResQAIAgentFailures
+        expr: sum(increase(resqai_agent_runs_total{outcome="error"}[5m])) > 2
+        for: 1m
+        annotations:
+          summary: ResQAI agent workflows repeatedly failed
+      - alert: ResQAIServerErrors
+        expr: sum(increase(resqai_http_requests_total{status=~"5.."}[5m])) > 5
+        for: 1m
+        annotations:
+          summary: ResQAI returned multiple server errors

@@ -1,0 +1,19 @@
+{
+  "tool": "k6 2.4.0",
+  "lane": "short Windows loopback read benchmark, SQLite and direct FastAPI",
+  "virtual_users_peak": 100,
+  "ramp_up_seconds": 30,
+  "peak_hold_seconds": 5,
+  "ramp_down_seconds": 20,
+  "read_checks": 2942,
+  "successful_read_checks": 2942,
+  "http_requests_including_login": 2943,
+  "http_failures": 0,
+  "whole_run_requests_per_second": 52.96,
+  "p50_response_ms": 3.77,
+  "p95_response_ms": 137.87,
+  "p99_response_ms": 817.38,
+  "p95_time_to_first_byte_ms": 132.2,
+  "threshold_result": "passed",
+  "production_capacity_inferred": false
+}
